@@ -130,3 +130,13 @@ test('location and shortcut toggles control dependent field visibility', async (
         }
     }
 });
+
+test('primary-only playback disables both multiscreen choices without clearing preferences', async () => {
+    const {matches, entryChanges} = await import('../web/config/settings-model.js');
+    for (const id of ['sameVideoOnScreens', 'preventSameVideoOnScreens']) {
+        assert.equal(matches(entry(id).enabledWhen, () => true), false);
+        assert.equal(matches(entry(id).enabledWhen, () => false), true);
+    }
+    assert.deepEqual(entryChanges(entry('onlyShowVideoOnPrimaryMonitor'), true, () => true, entries),
+        {onlyShowVideoOnPrimaryMonitor: true});
+});

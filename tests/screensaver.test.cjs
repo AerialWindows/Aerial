@@ -57,7 +57,7 @@ function renderer(type = 'dissolve', direction = 'left', easierTransitions, over
         cancelAnimationFrame(id) { frames.delete(id); },
         document: {body: {style: {}}, getElementById: id => id === 'video' ? players[0] : id === 'video2' ? players[1] : id === 'textDisplayArea' ? textOverlay : {style: {}}, addEventListener() {}},
         $: selector => ({...chain, html(value) { control.htmlWrites.push({selector, value}); return chain; }}),
-        electron: {videoText: video => video, videos: [{id: 'sample'}], store: {get: key => settings[key]},
+        electron: {syncLeader: overrides.syncLeader, syncFollower: overrides.syncFollower, videoText: video => video, videos: [{id: 'sample'}], store: {get: key => settings[key]},
             ipcRenderer: {invoke: async () => { control.selections++; return 'sample'; },
                 send(channel, data) { control.messages.push({channel, data}); },
                 on: (name, callback) => { events[name] = callback; }}},
@@ -105,6 +105,57 @@ async function flush() {
         await Promise.resolve();
     }
 }
+
+test('mirror follows skips, repeated IDs and drift without choosing or advancing on its own', async () => {
+    const leader = renderer('none', 'left', false, {syncLeader: true});
+    const follower = renderer('none', 'left', false, {syncFollower: true});
+    let sent = 0;
+    async function relay() {
+        await flush();
+        for (const {channel, data} of leader.control.messages.slice(sent)) {
+            if (channel === 'syncVideo') follower.events.syncVideo(data);
+        }
+        sent = leader.control.messages.length;
+        await flush();
+    }
+    await relay();
+    assert.equal(follower.players[1].paused, false);
+    leader.players[1].currentTime = 22;
+    leader.intervals.at(-1)();
+    await relay();
+    assert.equal(follower.players[1].currentTime, 22);
+    follower.players[1].currentTime = 22.04;
+    leader.intervals.at(-1)();
+    await relay();
+    assert.equal(follower.players[1].currentTime, 22.04);
+    follower.players[1].listeners.ended();
+    follower.events.newVideo();
+    await follower.tick(120000);
+    assert.equal(follower.loads.length, 1);
+    leader.events.newVideo();
+    await relay();
+    assert.equal(follower.players[0].paused, false);
+    assert.equal(follower.control.selections, 0);
+    follower.events.blankTheScreen();
+    leader.events.newVideo();
+    await relay();
+    assert.ok(follower.players.every(p => p.paused));
+});
+
+test('late monitor joins the latest video even after missing the initial broadcast', async () => {
+    const r = renderer('none', 'left', false, {syncFollower: true, customVideos: [{id: '_second'}]});
+    r.control.holdLoads = true;
+    r.events.syncVideo({sequence: 1, id: 'sample', time: 5, type: 'none'});
+    await flush();
+    r.control.holdLoads = false;
+    r.events.syncVideo({sequence: 2, id: '_second', time: 19, type: 'none'});
+    await flush();
+    r.control.pendingLoads.shift()();
+    await flush();
+    assert.equal(vm.runInContext('displayedVideo', r.context), '_second');
+    assert.equal(r.players[1].currentTime, 19);
+    assert.equal(r.control.selections, 0);
+});
 
 test('information overlays and caption timers use localized video text', async () => {
     const result = renderer('none', 'left', false, {displayText: {
