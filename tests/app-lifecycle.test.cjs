@@ -850,4 +850,8 @@ test('skip key advances all displays while other keys dismiss the screensaver', 
     data.skipVideosWithKey = false;
     handle({}, 'Space');
     assert.equal(quit, 2);
+    data.pauseWithSpace = true;
+    data.skipVideosWithKey = true;
+    handle({}, 'Space');
+    assert.deepEqual(messages.slice(-2), [[0, 'togglePause'], [1, 'togglePause']]);
 });

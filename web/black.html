@@ -6,9 +6,9 @@
 </head>
 <body style="background-color: black">
 <script>
-    const {ipcRenderer} = require('electron');
+    const {ipcRenderer} = window.electron;
     document.addEventListener('keydown', (e) => {
-        ipcRenderer.send('keyPress', e.code);
+        if (!e.repeat) ipcRenderer.send('keyPress', e.code);
     });
     document.addEventListener('mousedown', quitApp);
     setTimeout(function () {

@@ -868,3 +868,22 @@ test('all overlay lines and clocks follow the overlay monitor selection independ
         assert.equal(displayText.left[3].onlyShowOnScreen, original.left[3].onlyShowOnScreen);
     }
 });
+
+test('Space holds the active frame beyond its deadline and resumes from that frame', async () => {
+    const r = renderer('none');
+    await flush();
+    const player = r.players[1];
+    player.currentTime = 20;
+    r.events.togglePause();
+    await r.tick(90000);
+    assert.equal(player.paused, true);
+    assert.equal(r.control.selections, 1);
+    r.events.togglePause();
+    assert.equal(player.currentTime, 20);
+    assert.equal(player.paused, false);
+    await r.tick(130000);
+    assert.equal(r.control.selections, 2);
+    r.events.blankTheScreen();
+    r.events.togglePause();
+    assert.ok(r.players.every(p => p.paused));
+});
