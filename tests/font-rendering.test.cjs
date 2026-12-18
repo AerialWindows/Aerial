@@ -22,6 +22,8 @@ for (const file of ['config/fonts.js', 'screensaver.js']) {
         assert.match(style.rules[0], /local\("Helvetica Neue LT Std Regular"\), local\("Helvetica Neue LT Std"\)/);
         assert.equal(context.cssFontFamily('Helvetica Neue LT Std Regular'), family);
         assert.equal(style.rules.length, 1);
+        context.cssFontFamily('AppleSDGothicNeo');
+        assert.match(style.rules[1], /local\("AppleSDGothicNeo-Regular"\)/);
         assert.equal(context.cssFontFamily(''), '"Segoe UI", sans-serif');
     });
 }
