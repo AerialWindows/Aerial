@@ -868,3 +868,17 @@ test('all overlay lines and clocks follow the overlay monitor selection independ
         assert.equal(displayText.left[3].onlyShowOnScreen, original.left[3].onlyShowOnScreen);
     }
 });
+
+test('random custom start leaves room for playback and skips short clips', async () => {
+    const r = renderer('none', 'left', false, {randomCustomStart: true, customVideos: [{id: '_long'}]});
+    await flush();
+    r.context.electron.ipcRenderer.invoke = async () => '_long';
+    vm.runInContext('Math.random = () => 0.5', r.context);
+    r.events.newVideo();
+    await flush();
+    assert.equal(r.players[0].currentTime, 25);
+    r.players[1].duration = 5;
+    r.events.newVideo();
+    await flush();
+    assert.equal(r.players[1].currentTime, 0);
+});

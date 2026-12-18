@@ -99,6 +99,13 @@ function prepareNext(id = null, skipSources = []) {
         if (job.cancelled || blackScreen) {
             throw new Error('Playback cancelled');
         }
+        if (!skipSources.length && job.id.startsWith('_') && electron.store.get('randomCustomStart')
+            && Number.isFinite(player.duration)) {
+            const latest = player.duration - (duration / 1000 + 10) * player.playbackRate;
+            if (latest > 0) {
+                player.currentTime = Math.random() * latest;
+            }
+        }
         return job.id;
     })();
     // A preload may fail before the transition timer consumes its promise.

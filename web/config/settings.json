@@ -859,6 +859,16 @@
                 "handler": "selectCustomLocation"
             },
             {
+                "id": "randomCustomStart",
+                "key": "randomCustomStart",
+                "name": "Start custom videos at a random point",
+                "type": "checkbox",
+                "section": "customVideo",
+                "valueType": "boolean",
+                "default": false,
+                "description": "Short videos play from the beginning."
+            },
+            {
                 "id": "customVideos",
                 "key": "customVideos",
                 "name": "Custom videos",

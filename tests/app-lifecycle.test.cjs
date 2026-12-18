@@ -851,3 +851,11 @@ test('skip key advances all displays while other keys dismiss the screensaver', 
     handle({}, 'Space');
     assert.equal(quit, 2);
 });
+
+test('pruning missing custom videos preserves later selections', () => {
+    const data = {allowedVideos: ['a', '_missing', '_valid', 'b'], customVideos: [{id: '_valid'}]};
+    section('function updateCustomVideos()', 'async function downloadVideos()', {
+        store: {get: key => data[key], set: (key, value) => data[key] = value}
+    }).updateCustomVideos();
+    assert.deepEqual(data.allowedVideos, ['a', '_valid', 'b']);
+});

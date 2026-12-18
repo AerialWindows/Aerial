@@ -1170,7 +1170,7 @@ function updateCustomVideos() {
                 }
             });
             if (index === -1) {
-                allowedVideos.splice(index, 1);
+                allowedVideos.splice(i, 1);
                 i--;
             }
         }
