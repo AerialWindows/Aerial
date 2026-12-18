@@ -226,6 +226,7 @@ function createSSWindow(argv) {
             width: displays[i].size.width,
             height: displays[i].size.height,
             webPreferences: {
+                disableWakeLocks: store.get('respectDisplaySleep') === true,
                 backgroundThrottling: false,
                 nodeIntegration: false,
                 contextIsolation: true,
@@ -264,7 +265,15 @@ function createSSWindow(argv) {
             win.show();
             if (!nq) {
                 // Apply full monitor bounds after Windows has placed the visible window.
-                win.setBounds(displays[i].bounds);
+                const fitDisplay = (_, display) => {
+                    if (display.id === displays[i].id && win && !win.isDestroyed()) {
+                        win.setBounds(display.bounds);
+                    }
+                };
+                screen.on('display-metrics-changed', fitDisplay);
+                win.once('closed', () => screen.removeListener('display-metrics-changed', fitDisplay));
+                const current = screen.getAllDisplays().find(display => display.id === displays[i].id);
+                win.setBounds((current || displays[i]).bounds);
                 win.setAlwaysOnTop(true, 'screen-saver');
             }
             if (displays[i].id === cursorDisplayId) {

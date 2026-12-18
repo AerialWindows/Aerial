@@ -768,12 +768,14 @@ for (const [primaryOnly, noQuit, taskbarEdge] of [true, false].flatMap(primaryOn
             }
             isDestroyed() { return false; }
         }
+        const metrics = new (require('node:events').EventEmitter)();
         const context = section('function createSSWindow(', 'function createSSPWindow(', {
             BrowserWindow: Window, path: require('node:path'), __dirname: require('node:path').resolve(__dirname, '..'),
             nq: noQuit, screens: [], screenIds: [], calculateAstronomy() {},
             dismissStartMenu: () => { dismissals++; return dismissal; },
-            store: {get: key => key === 'onlyShowVideoOnPrimaryMonitor' ? primaryOnly : ['a'], set() {}},
-            screen: {getAllDisplays: () => displays, getPrimaryDisplay: () => displays[0],
+            store: {get: key => key === 'onlyShowVideoOnPrimaryMonitor' ? primaryOnly : key === 'respectDisplaySleep' ? !noQuit : ['a'], set() {}},
+            screen: {on: metrics.on.bind(metrics), removeListener: metrics.removeListener.bind(metrics),
+                getAllDisplays: () => displays, getPrimaryDisplay: () => displays[0],
                 getCursorScreenPoint: () => ({x: -100, y: 200}), getDisplayNearestPoint: () => displays[1]}
         });
         context.createSSWindow();
@@ -787,6 +789,7 @@ for (const [primaryOnly, noQuit, taskbarEdge] of [true, false].flatMap(primaryOn
             assert.equal(win.options.webPreferences.contextIsolation, true);
             assert.equal(win.options.webPreferences.nodeIntegration, false);
             assert.equal(win.options.webPreferences.backgroundThrottling, false);
+            assert.equal(win.options.webPreferences.disableWakeLocks, !noQuit);
             assert.equal(win.options.fullscreen, false);
             const showVideo = !primaryOnly || i === 0;
             assert.equal(win.options.transparent, showVideo);
@@ -815,6 +818,14 @@ for (const [primaryOnly, noQuit, taskbarEdge] of [true, false].flatMap(primaryOn
         assert.equal(windows[0].file, 'web/screensaver.html');
         assert.equal(windows[1].file, primaryOnly ? 'web/black.html' : 'web/screensaver.html');
         assert.equal(windows[1].focused, true);
+        displays[1].bounds = {x: -1600, y: 0, width: 1600, height: 900};
+        metrics.emit('display-metrics-changed', {}, displays[1]);
+        if (!noQuit) {
+            assert.deepEqual(windows[1].bounds, displays[1].bounds);
+            assert.deepEqual(windows[0].bounds, displays[0].bounds);
+        }
+        windows.forEach(win => win.events.closed());
+        assert.equal(metrics.listenerCount('display-metrics-changed'), 0);
     });
 }
 
