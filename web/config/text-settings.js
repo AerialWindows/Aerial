@@ -332,7 +332,8 @@ export function initTextSettings(root) {
     }
 
     function fontField(value, onChange, label = 'Font') {
-        const sample = element('p', {className: 'font-preview'}, 'AaBbCc 123');
+        const lang = locale();
+        const sample = element('p', {className: 'font-preview', lang}, window.moment().locale(lang).format('dddd') + ' AaBbCc 123');
         sample.style.fontFamily = cssFontFamily(value);
         const control = input('text', value, value => {
             if (!fonts.length || fonts.includes(value)) {

@@ -27,6 +27,9 @@ function ensureLocalFontFace(font) {
         let fontNameWithoutRegular = fontName.replace(/\s+Regular$/i, "");
         if (fontNameWithoutRegular !== fontName) {
             fontSources.push(fontNameWithoutRegular);
+        } else {
+            // CSS local() resolves full face and PostScript names, not just families.
+            fontSources.push(fontName + ' Regular', fontName.replace(/\s/g, '') + '-Regular');
         }
 
         let style = document.getElementById("aerial-local-font-faces");

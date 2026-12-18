@@ -626,6 +626,9 @@ function ensureLocalFontFace(font) {
         let fontNameWithoutRegular = fontName.replace(/\s+Regular$/i, "");
         if (fontNameWithoutRegular !== fontName) {
             fontSources.push(fontNameWithoutRegular);
+        } else {
+            // CSS local() resolves full face and PostScript names, not just families.
+            fontSources.push(fontName + ' Regular', fontName.replace(/\s/g, '') + '-Regular');
         }
 
         let style = document.getElementById("aerial-local-font-faces");
@@ -653,6 +656,7 @@ function cssFontFamily(font) {
     return `${cssString(alias)}, ${cssString(fontName)}, "Segoe UI", sans-serif`;
 }
 
+textOverlay.lang = dateTimeLocale();
 $('.displayText').css('font-family', cssFontFamily(electron.store.get('textFont'))).css('font-size', `${electron.store.get('textSize')}${electron.store.get('textSizeUnit') === 'vh' ? 'vh' : 'vw'}`).css('color', `${electron.store.get('textColor')}`);
 
 //draw text
@@ -718,8 +722,8 @@ function displayTextPosition(position, displayLocation) {
         if (line.type === 'time' && overlayVisibleOnScreen(position, line)) {
             runClock(position, i, line.timeString);
         }
-        if (!displayText[position][i].defaultFont) {
-            $(`#${position}-${i}`).css('font-family', cssFontFamily(displayText[position][i].font)).css('font-size', `${displayText[position][i].fontSize}${electron.store.get('textSizeUnit') === 'vh' ? 'vh' : 'vw'}`).css('color', `${displayText[position][i].fontColor}`);
+        if (line.defaultFont === false) {
+            $(`#${position}-${i}`).css('font-family', cssFontFamily(line.font || electron.store.get('textFont'))).css('font-size', `${displayText[position][i].fontSize}${electron.store.get('textSizeUnit') === 'vh' ? 'vh' : 'vw'}`).css('color', `${displayText[position][i].fontColor}`);
         }
     }
 }

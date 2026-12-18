@@ -52,6 +52,7 @@ function renderer(type = 'dissolve', direction = 'left', easierTransitions, over
         setInterval(callback) { intervals.push(callback); return intervals.length; },
         clearInterval(id) { if (id) { intervals[id - 1] = () => {}; } },
         Date: class extends Date { getMilliseconds() { return 0; } },
+        dateTimeLocale: () => settings.dateTimeLanguage || 'en',
         localizedDateTime: () => ({format: () => "12:34"}),
         requestAnimationFrame(callback) { const id = ++sequence; frames.set(id, callback); return id; },
         cancelAnimationFrame(id) { frames.delete(id); },
@@ -79,7 +80,7 @@ function renderer(type = 'dissolve', direction = 'left', easierTransitions, over
         }}
     });
     vm.runInContext(fs.readFileSync(path.join(__dirname, '../web/screensaver.js'), 'utf8'), context);
-    return {players, loads, events, intervals, timers, frames, context, control, settings,
+    return {textOverlay, players, loads, events, intervals, timers, frames, context, control, settings,
         async tick(time) {
             while (true) {
                 const next = [...timers.entries()].filter(([, timer]) => timer.due <= time)
@@ -867,4 +868,8 @@ test('all overlay lines and clocks follow the overlay monitor selection independ
         assert.equal(displayText.left[2].onlyShowOnScreen, original.left[2].onlyShowOnScreen);
         assert.equal(displayText.left[3].onlyShowOnScreen, original.left[3].onlyShowOnScreen);
     }
+});
+
+test('overlay language follows the selected language for font fallback', () => {
+    assert.equal(renderer('none', 'left', false, {dateTimeLanguage: 'ko'}).textOverlay.lang, 'ko');
 });
