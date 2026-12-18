@@ -15,6 +15,16 @@
                 "unit": "minutes"
             },
             {
+                "id": "respectDisplaySleep",
+                "key": "respectDisplaySleep",
+                "name": "Respect Windows display sleep settings",
+                "type": "checkbox",
+                "section": "general",
+                "valueType": "boolean",
+                "default": false,
+                "description": "Allow Windows to turn off the display while videos are playing, even if blanking is disabled."
+            },
+            {
                 "id": "blankAfter",
                 "key": "blankAfter",
                 "name": "Blank screen after",
