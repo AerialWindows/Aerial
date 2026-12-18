@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+
+PackageIdentifier: AerialWindows.Aerial
+PackageVersion: 2.0.2
+PackageLocale: en-US
+Publisher: AerialWindows
+PublisherUrl: https://github.com/AerialWindows
+PackageName: Aerial
+PackageUrl: https://github.com/AerialWindows/Aerial
+License: MIT
+LicenseUrl: https://github.com/AerialWindows/Aerial/blob/v2.0.2/LICENSE
+ShortDescription: Apple TV screen saver for Windows
+ReleaseNotesUrl: https://github.com/AerialWindows/Aerial/releases/tag/v2.0.2
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
