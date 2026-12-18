@@ -216,6 +216,9 @@ function createSSWindow(argv) {
     previouslyPlayed = [];
     let displays = screen.getAllDisplays();
     store.set('numDisplays', displays.length);
+    const mirror = displays.length > 1 && store.get('sameVideoOnScreens') === true
+        && !store.get('onlyShowVideoOnPrimaryMonitor');
+    const followers = new Set();
     const cursorDisplayId = screen.getDisplayNearestPoint(screen.getCursorScreenPoint()).id;
     const startMenuDismissed = nq ? Promise.resolve() : dismissStartMenu().catch(() => {
         // A blocked or unavailable shell helper must not prevent the saver from starting.
@@ -227,6 +230,7 @@ function createSSWindow(argv) {
             height: displays[i].size.height,
             webPreferences: {
                 backgroundThrottling: false,
+                additionalArguments: mirror ? [i === 0 ? '--aerial-leader' : '--aerial-follower'] : [],
                 nodeIntegration: false,
                 contextIsolation: true,
                 enableRemoteModule: false,
@@ -247,6 +251,16 @@ function createSSWindow(argv) {
             icon: path.join(__dirname, '..', 'images', 'icon', 'icon.ico'),
             show: false
         })
+        if (mirror && i === 0) {
+            // Only this session's first saver can drive the other video windows.
+            win.webContents.ipc.on('syncVideo', (_, state) => {
+                for (const follower of followers) {
+                    if (!follower.isDestroyed()) follower.send('syncVideo', state);
+                }
+            });
+        } else if (mirror) {
+            followers.add(win.webContents);
+        }
         if (!showVideo) {
             win.loadFile('web/black.html');
         } else {
