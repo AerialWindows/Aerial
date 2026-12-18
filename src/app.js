@@ -810,7 +810,11 @@ ipcMain.on('quitApp', (event, arg) => {
 });
 
 ipcMain.on('keyPress', (event, key) => {
-    if (key === 'ArrowLeft' || key === 'ArrowRight'
+    if (key === 'Space' && store.get('pauseWithSpace')) {
+        for (const win of screens) {
+            win.webContents.send('togglePause');
+        }
+    } else if (key === 'ArrowLeft' || key === 'ArrowRight'
         || (key === store.get('skipKey') && store.get('skipVideosWithKey'))) {
         for (let i = 0; i < screens.length; i++) {
             screens[i].webContents.send(key === 'ArrowLeft' ? 'previousVideo' : 'newVideo');

@@ -15,6 +15,7 @@ let poiTimeout = [];
 let currentPlayer = 0;
 let generation = 0;
 let preparingVideo = false;
+let pausedByUser = false;
 let nextTimer;
 let preparationTimer;
 let preparation;
@@ -38,7 +39,9 @@ function quitApp() {
     electron.ipcRenderer.send('quitApp');
 }
 if (!electron.embeddedPreview) {
-    document.addEventListener('keydown', event => electron.ipcRenderer.send('keyPress', event.code));
+    document.addEventListener('keydown', event => {
+        if (!event.repeat) electron.ipcRenderer.send('keyPress', event.code);
+    });
 }
 if (!electron.embeddedPreview && electron.store.get('wakeOnMouseClick') !== false) {
     document.addEventListener('mousedown', quitApp);
@@ -404,7 +407,11 @@ async function newVideo(recover = false, navigationIndex = null) {
             preparation = null;
             preparingVideo = false;
             recoveryPending = false;
-            scheduleNext();
+            if (pausedByUser) {
+                pausePlayback();
+            } else {
+                scheduleNext();
+            }
         }
     } catch (error) {
         if (token === generation && !blackScreen && error.message !== 'Playback cancelled') {
@@ -532,7 +539,7 @@ const healthInterval = setInterval(() => {
     sampleFrame(player);
 }, 3000);
 
-function drawDynamicText() {
+function drawDynamicText(elapsed = 0) {
     poiTimeout = clearTimeouts(poiTimeout);
     const video = videosById.get(currentlyPlaying);
 
@@ -553,7 +560,7 @@ function drawDynamicText() {
                 textArea.attr('dir', 'auto');
                 if (line.infoType === "poi" && position !== "random") {
                     if (videoInfo["pointsOfInterest"] !== undefined) {
-                        changePOI(position, i, -1, videoInfo["pointsOfInterest"]);
+                        changePOI(position, i, -1, videoInfo["pointsOfInterest"], elapsed);
                     } else {
                         changePOI(position, i, -1, {"0": ""});
                     }
@@ -566,14 +573,14 @@ function drawDynamicText() {
     }
 }
 
-function changePOI(position, line, currentPOI, poiList) {
+function changePOI(position, line, currentPOI, poiList, elapsed = 0) {
     let poiS = Object.keys(poiList);
     for (let i = 0; i < poiS.length; i++) {
-        if (Number(poiS[i]) > currentPOI) {
+        if (Number(poiS[i]) > currentPOI && !(Number(poiS[i + 1]) <= elapsed)) {
             $(`#${position}-${line}`).attr('dir', 'auto').text(poiList[poiS[i]]);
-            if (i < poiS.length - 1) {
+            if (!pausedByUser && i < poiS.length - 1) {
                 const rate = videoPlayback.speed(currentlyPlaying);
-                poiTimeout.push(setTimeout(changePOI, (Number(poiS[i + 1]) - Number(poiS[i])) * 1000 / rate || 0, position, line, poiS[i], poiList));
+                poiTimeout.push(setTimeout(changePOI, (Number(poiS[i + 1]) - Math.max(elapsed, Number(poiS[i]))) * 1000 / rate || 0, position, line, poiS[i], poiList));
             }
             break;
         }
@@ -822,6 +829,29 @@ electron.ipcRenderer.on('newVideo', () => newVideo());
 electron.ipcRenderer.on('previousVideo', () => {
     if (historyIndex > 0) {
         newVideo(false, historyIndex - 1);
+    }
+});
+function pausePlayback() {
+    clearTimeout(nextTimer);
+    clearTimeout(preparationTimer);
+    poiTimeout = clearTimeouts(poiTimeout);
+    containers[currentPlayer].pause();
+}
+
+electron.ipcRenderer.on('togglePause', () => {
+    if (blackScreen) return;
+    pausedByUser = !pausedByUser;
+    // Finish any in-flight transition before pausing the new active player.
+    if (preparingVideo) return;
+    if (pausedByUser) {
+        pausePlayback();
+    } else {
+        const player = containers[currentPlayer];
+        player.play().catch(() => {
+            if (!pausedByUser && player === containers[currentPlayer]) recoverPlayback();
+        });
+        drawDynamicText(player.currentTime);
+        scheduleNext();
     }
 });
 electron.ipcRenderer.on('blankTheScreen', () => {

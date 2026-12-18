@@ -119,6 +119,16 @@
                 "default": true
             },
             {
+                "id": "pauseWithSpace",
+                "key": "pauseWithSpace",
+                "name": "Pause and resume with Space",
+                "type": "checkbox",
+                "section": "interactions",
+                "valueType": "boolean",
+                "default": false,
+                "description": "If Space is also your skip key, use the arrow keys to change videos."
+            },
+            {
                 "id": "skipVideosWithKey",
                 "key": "skipVideosWithKey",
                 "name": "Use a key to skip videos",
