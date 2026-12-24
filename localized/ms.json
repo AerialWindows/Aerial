@@ -1297,5 +1297,242 @@
       "215": "Terbang melintasi Matthes Crest di\nTaman Negara Yosemite, Amerika Syarikat",
       "396": "Bergerak ke arah Tuolumne Meadows di\nTaman Negara Yosemite, Amerika Syarikat"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "Golden Gate Matahari Terbenam",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate Matahari Terbenam"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "Golden Gate Siang",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate Siang"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "Golden Gate Petang",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate Petang"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "Golden Gate Malam",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate Malam"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "Teres Purba Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Menghampiri Pisac\ndi Lembah Suci, Peru",
+      "51": "Mengembara di atas teres pertanian purba\ndi Lembah Suci, Peru"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "Jelapang Purba Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Menghampiri jelapang Inca purba\ndi Lembah Suci, Peru",
+      "42": "Mengembara di atas jelapang Inca purba\ndi Lembah Suci, Peru",
+      "122": "Di atas tanah ladang altitud tinggi\ndi Lembah Suci, Peru",
+      "177": "Di atas Andes\ndi Lembah Suci, Peru"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "Fajar Andes",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Mengembara di atas pergunungan semasa fajar\ndi Andes, Peru"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "Pergunungan Andes",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Terapung ke arah Humantay\ndi Andes, Peru",
+      "120": "Menghampiri Tasik Humantay\ndi Andes, Peru"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "Cahuachi Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Terbang di atas Cahuachi\ndi Gurun Nazca, Peru",
+      "220": "Di atas Gurun Nazca, Peru"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "Tanah Ladang Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Terbang di atas tanah ladang petak-petak\ndi Cusco, Peru"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "Tempat Perlindungan Gunung Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Terapung di atas Lembah Sungai Apurímac\ndi Cusco, Peru",
+      "144": "Melintasi Waqrapukara\ndi Cusco, Peru",
+      "221": "Di atas Lembah Sungai Apurímac\ndi Cusco, Peru"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "Geoglif Angksawan Nazca",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Gurun Nazca, Peru",
+      "81": "Menghampiri geoglif Angkasawan\ndi Gurun Nazca, Peru",
+      "129": "Melintasi geoglif Angkasawan\ndi Gurun Nazca, Peru"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "Garisan Nazca Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Di atas Garisan Nazca\ndi Gurun Nazca, Peru"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "Geoglif Nuri Nazca",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Menghampiri geoglif Nuri\ndi Gurun Nazca, Peru",
+      "28": "Melintasi geoglif Nuri\ndi Gurun Nazca, Peru",
+      "200": "Terbang di atas Garisan Nazca\ndi Gurun Nazca, Peru"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "Gunung Pelangi Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Mengembara melalui Lembah Merah\ndi Andes, Peru",
+      "318": "Menghampiri Vinicunca\ndi Andes, Peru",
+      "374": "Melintasi di atas Vinicunca\ndi Andes, Peru"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "Lembah Merah Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Melintasi di atas Vinicunca\ndi Andes, Peru",
+      "245": "Mengembara melalui Lembah Merah\ndi Andes, Peru"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "Lembah Sungai Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Terbang di atas Sungai Apurímac\ndi Cusco, Peru"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "Lembah Suci Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Melintasi jelapang Inca purba\ndi Lembah Suci, Peru",
+      "96": "Terapung di atas Sungai Urubamba pada \nmatahari terbenam di Lembah Suci, Peru"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "Teres Garam Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Di atas Lombong Garam Maras\ndi Cusco, Peru"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "Rizab Tres Cañones Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Mengembara di atas Sungai Apurímac\ndi Rizab Tres Cañones, Peru",
+      "186": "Menghampiri tapak arkeologi Taqrachullu\ndi Rizab Tres Cañones, Peru",
+      "241": "Melintasi di atas tapak arkeologi \nTaqrachullu di Rizab Tres Cañones, Peru"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "TV & Filem",
+    "pointsOfInterest": {
+      "0": "Menghampiri Stadium Nelson Road\nTed Lasso di Apple TV",
+      "220": "Di atas Stadium Nelson Road\nTed Lasso di Apple TV",
+      "307": "Utara Stadium Nelson Road\nTed Lasso di Apple TV"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Foundation",
+    "group": "TV & Filem",
+    "pointsOfInterest": {
+      "0": "Perkampungan di planet Synnax\nFoundation di Apple TV"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Prehistoric Planet: Ice Age",
+    "group": "TV & Filem",
+    "pointsOfInterest": {
+      "0": "Migrasi mamot\nPrehistoric Planet: Ice Age di Apple TV"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "Golden Gate Cerah (landskap)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Cerah (landskap)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "Golden Gate Cerah (potret)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Cerah (potret)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "Golden Gate Gelap (landskap)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Gelap (landskap)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "Golden Gate Gelap (potret)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Gelap (potret)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "Mac Ungu",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac Ungu"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "Mac Biru",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac Biru"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "Mac Merah Jambu",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac Merah Jambu"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "Mac Kuning",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac Kuning"
+    }
   }
 }

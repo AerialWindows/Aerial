@@ -1297,5 +1297,242 @@
       "215": "Flyger över Matthes Crest i\nnationalparken Yosemite i USA",
       "396": "Reser mot Tuolumne Meadows i\nnationalparken Yosemite i USA"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "Golden Gate vid solnedgång",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate vid solnedgång"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "Golden Gate på dagen",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate på dagen"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "Golden Gate på kvällen",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate på kvällen"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "Golden Gate på natten",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate på natten"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "Perus gamla terrasser",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På väg mot Pisac\ni Urubambadalen i Peru",
+      "51": "Reser över gamla jordbruksterrasser\ni Urubambadalen i Peru"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "Perus gamla kornbodar",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På väg mot gamla inkakornbodar\ni Urubambadalen i Peru",
+      "42": "Reser över gamla inkakornbodar\ni Urubambadalen i Peru",
+      "122": "Över jordbruksmark på hög höjd\ni Urubambadalen i Peru",
+      "177": "Över Anderna\ni Urubambadalen i Peru"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "Gryning i Anderna",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Reser över bergen vid gryningen\ni Anderna i Peru"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "Anderna",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Svävar mot Humantay\ni Anderna i Peru",
+      "120": "På väg mot Humantaysjön\ni Anderna i Peru"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "Cahuachi i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Flyger över Cahuachi\ni Nazcaöknen i Peru",
+      "220": "Över Nazcaöknen i Peru"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "Jordbruksmark i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Flyger över lapptäcksliknande jordbruksmark\ni Cusco i Peru"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "Bergsskyddsområde i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Svävar över Apurímacfloddalen\ni Cusco i Peru",
+      "144": "Passerar Waqrapukara\ni Cusco i Peru",
+      "221": "Över Apurímacfloddalen\ni Cusco i Peru"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "Astronautgeoglyfen i Nazcaöknen",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Nazcaöknen i Peru",
+      "81": "På väg mot astronautgeoglyfen\ni Nazcaöknen i Peru",
+      "129": "Passerar astronautgeoglyfen\ni Nazcaöknen i Peru"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "Nazcalinjerna i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Över Nazcalinjerna\ni Nazcaöknen i Peru"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "Papegojgeoglyfen i Nazcaöknen",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På väg mot papegojgeoglyfen\ni Nazcaöknen i Peru",
+      "28": "Passerar papegojgeoglyfen\ni Nazcaöknen i Peru",
+      "200": "Flyger över Nazcalinjerna\ni Nazcaöknen i Peru"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "Regnbågsberget i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Reser genom Röda dalen\ni Anderna i Peru",
+      "318": "På väg mot Vinicunca\ni Anderna i Peru",
+      "374": "Passerar över Vinicunca\ni Anderna i Peru"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "Röda dalen i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Passerar över Vinicunca\ni Anderna i Peru",
+      "245": "Reser genom Röda dalen\ni Anderna i Peru"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "Urubambadalen",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Flyger över Apurímacfloden\ni Cusco i Peru"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "Urubambadalen i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Passerar gamla inkakornbodar\ni Urubambadalen i Peru",
+      "96": "Svävar över Urubambafloden vid solnedgången\ni Urubambadalen i Peru"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "Saltterrasser i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Över saltgruvorna i Maras\ni Cusco i Peru"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "Naturreservatet Tres Cañones i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Reser över Apurímacfloden \ni naturreservatet Tres Cañones i Peru",
+      "186": "På väg mot den arkeologiska platsen Taqrachullu\ni naturreservatet Tres Cañones i Peru",
+      "241": "Passerar över det arkeologiska området Taqrachullu\ni naturreservatet Tres Cañones i Peru"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "TV och filmer",
+    "pointsOfInterest": {
+      "0": "På väg mot Nelson Road Stadium\nTed Lasso på Apple TV",
+      "220": "Över Nelson Road Stadium\nTed Lasso på Apple TV",
+      "307": "Norr om Nelson Road Stadium\nTed Lasso på Apple TV"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Foundation",
+    "group": "TV och filmer",
+    "pointsOfInterest": {
+      "0": "Byar på planeten Synnax\nFoundation på Apple TV"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Prehistoric Planet: Ice Age",
+    "group": "TV och filmer",
+    "pointsOfInterest": {
+      "0": "En mammutvandring\nPrehistoric Planet: Ice Age på Apple TV"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "Golden Gate Ljus (liggande)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Ljus (liggande)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "Golden Gate Ljus (stående)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Ljus (stående)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "Golden Gate Mörk (liggande)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Mörk (liggande)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "Golden Gate Mörk (stående)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Mörk (stående)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "Lila Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Lila Mac"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "Blå Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Blå Mac"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "Rosa Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Rosa Mac"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "Gul Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Gul Mac"
+    }
   }
 }

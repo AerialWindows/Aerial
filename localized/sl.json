@@ -1297,5 +1297,242 @@
       "215": "Let nad grebenom Matthes v\nnarodnem parku Yosemite, Združene države",
       "396": "Premikanje proti travnikom Tuolumne v\nnarodnem parku Yosemite, Združene države"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "Most Golden Gate ob sončnem zahodu",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Most Golden Gate ob sončnem zahodu"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "Most Golden Gate podnevi",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Most Golden Gate podnevi"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "Most Golden Gate zvečer",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Most Golden Gate zvečer"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "Most Golden Gate ponoči",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Most Golden Gate ponoči"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "Starodavne terase v Peruju",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Približevanje kraju Pisac\nv Sveti dolini v Peruju",
+      "51": "Potovanje nad starodavnimi kmetijskimi terasami\nv Sveti dolini v Peruju"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "Perujske starodavne žitnice",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Približevanje starodavnim žitnicam Inkov\nv Sveti dolini v Peruju",
+      "42": "Potovanje nad starodavnimi žitnicami Inkov\nv Sveti dolini v Peruju",
+      "122": "Nad visokogorskim kmetijskim zemljiščem\nv Sveti dolini v Peruju",
+      "177": "Nad Andi\nv Sveti dolini v Peruju"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "Zarja v Andih",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Potovanje čez gore ob zori\nv Andih v Peruju"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "Andi",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Lebdenje proti jezeru Humantay\nv Andih v Peruju",
+      "120": "Približevanje jezeru Humantay\nv Andih v Peruju"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "Najdišče Cahuachi v Peruju",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let nad najdiščem Cahuachi\nv puščavi Nazca v Peruju",
+      "220": "Nad puščavo Nazca v Peruju"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "Kmetijska zemljišča v Peruju",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let nad mozaikom kmetijskih zemljišč\nv Cuscu v Peruju"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "Gorsko svetišče v Peruju",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Lebdenje nad dolino reke Apurímac\nv Cuscu v Peruju",
+      "144": "Prelet najdišča Waqrapukara\nv Cuscu v Peruju",
+      "221": "Nad dolino reke Apurímac\nv Cuscu v Peruju"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "Geoglif Astronavt v puščavi Nazca",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Puščava Nazca v Peruju",
+      "81": "Približevanje geoglifu Astronavt\nv puščavi Nazca v Peruju",
+      "129": "Prelet geoglifa Astronavt\nv puščavi Nazca v Peruju"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "Črte v puščavi Nazca v Peruju",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let nad črtami Nazca\nv puščavi Nazca v Peruju"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "Geoglif Papiga v puščavi Nazca",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Približevanje geoglifu Papiga\nv puščavi Nazca v Peruju",
+      "28": "Prelet geoglifa Papiga\nv puščavi Nazca v Peruju",
+      "200": "Let nad črtami Nazca\nv puščavi Nazca v Peruju"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "Mavrična gora v Peruju",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Potovanje skozi Rdečo dolino\nv Andih v Peruju",
+      "318": "Približevanje gori Vinicunca\nv Andih v Peruju",
+      "374": "Prelet gore Vinicunca\nv Andih v Peruju"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "Rdeča dolina v Peruju",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Prelet gore Vinicunca\nv Andih v Peruju",
+      "245": "Potovanje skozi Rdečo dolino\nv Andih v Peruju"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "Rečna dolina v Peruju",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let nad reko Apurímac\nv Cuscu v Peruju"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "Sveta dolina v Peruju",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Prelet starodavnih žitnic Inkov\nv Sveti dolini v Peruju",
+      "96": "Lebdenje nad reko Urubamba ob sončnem zahodu\nv Sveti dolini v Peruju"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "Solne terase v Peruju",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Nad solinami Maras\nv Cuscu v Peruju"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "Rezervat Tres Cañones v Peruju",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Potovanje čez reko Apurímac\nv rezervatu Tres Cañones v Peruju",
+      "186": "Približevanje arheološkemu najdišču Taqrachullu\nv rezervatu Tres Cañones v Peruju",
+      "241": "Prelet arheološkega najdišča Taqrachullu\nv rezervatu Tres Cañones v Peruju"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "TV-oddaje in filmi",
+    "pointsOfInterest": {
+      "0": "Približevanje stadionu Nelson Road\nTed Lasso v storitvi Apple TV",
+      "220": "Nad stadionom Nelson Road\nTed Lasso v storitvi Apple TV",
+      "307": "Severno od stadiona Nelson Road\nTed Lasso v storitvi Apple TV"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Foundation",
+    "group": "TV-oddaje in filmi",
+    "pointsOfInterest": {
+      "0": "Vasi na planetu Synnax\nSerija Foundation v storitvi Apple TV"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Prazgodovinski planet: Ledena doba",
+    "group": "TV-oddaje in filmi",
+    "pointsOfInterest": {
+      "0": "Selitev mamutov\nPrazgodovinski planet: Ledena doba v storitvi Apple TV"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "Golden Gate Svetlo (ležeče)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Svetlo (ležeče)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "Golden Gate Svetlo (pokončno)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Svetlo (pokončno)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "Golden Gate Temno (ležeče)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Temno (ležeče)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "Golden Gate Temno (pokončno)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Temno (pokončno)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "Mac, vijolično",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac, vijolično"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "Mac, modro",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac, modro"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "Mac, rožnato",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac, rožnato"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "Mac, rumeno",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac, rumeno"
+    }
   }
 }

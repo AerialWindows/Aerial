@@ -30,11 +30,12 @@ test('all English selections keep every preferred name, group, caption and times
             assert.equal(video.pointsOfInterest, undefined);
         }
     }
-    assert.equal(Object.values(english).reduce((count, value) => count + Object.keys(value.pointsOfInterest).length, 0), 398);
+    assert.equal(Object.values(english).reduce((count, value) => count + Object.keys(value.pointsOfInterest).length, 0), 449);
 });
 
-test('all packs contain 152 names and complete caption timelines', () => {
+test('all packs contain every video name and complete caption timelines', () => {
     const localize = createVideoLocalizer({videos, locales});
+    assert.equal(videos.length, 183);
     assert.equal(locales.length, 43);
     let gaps = 0;
     for (const locale of locales) {
@@ -54,8 +55,28 @@ test('all packs contain 152 names and complete caption timelines', () => {
     }
     assert.equal(gaps, 0);
     const report = require('../localized/import-report.json');
+    assert.equal(report.videos, videos.length);
     assert.equal(report.remainingGaps.length, 0);
-    assert.equal(report.sourceGaps.length, 333);
+    assert.equal(report.sourceGaps.length, 849);
+});
+
+test('new Apple TV shows, macOS screens and Peru scenes have selectable sources', () => {
+    const {getVideoSources} = require('../src/video-sources');
+    const settings = {get: key => ({allowH265: true, allow4K: true})[key]};
+    for (const [label, type, count] of [
+        ['AppleTV Shows', 'appletv', 3], ['MacOS screens', 'macos', 8], ['Peru', 'landscape', 16]
+    ]) {
+        const collection = videos.filter(video => video.accessibilityLabel === label);
+        assert.equal(collection.length, count);
+        for (const video of collection) {
+            assert.equal(video.type, type);
+            assert.ok(getVideoSources(video, settings).length > 0);
+        }
+    }
+    const stadium = videos.find(video => video.name === 'Ted Lasso');
+    assert.deepEqual(Object.keys(english[stadium.id].pointsOfInterest), ['0', '220', '307']);
+    const french = require('../localized/fr.json');
+    assert.notEqual(french[stadium.id].pointsOfInterest['220'], english[stadium.id].pointsOfInterest['220']);
 });
 
 test('localized metadata leaves sources, IDs and custom videos untouched and caches packs', () => {

@@ -1297,5 +1297,242 @@
       "215": "Sobrevolando Matthes Crest en el\nParque Nacional de Yosemite, Estados Unidos",
       "396": "Avanzando hacia Tuolumne Meadows\nen el Parque Nacional de Yosemite, Estados Unidos"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "Puesta de sol en el Golden Gate",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Puesta de sol en el Golden Gate"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "Golden Gate de día",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate de día"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "Golden Gate por la tarde",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate por la tarde"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "Golden Gate de noche",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate de noche"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "Terrazas ancestrales de Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Llegando a Pisac\nen el Valle Sagrado, Perú",
+      "51": "Viajando por las terrazas agrícolas ancestrales\ndel Valle Sagrado, Perú"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "Graneros ancestrales de Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Llegando a los graneros incas ancestrales\ndel Valle Sagrado, Perú",
+      "42": "Sobrevolando los graneros incas ancestrales\ndel Valle Sagrado, Perú",
+      "122": "Sobre campos de cultivo de gran altitud\nen el Valle Sagrado, Perú",
+      "177": "Sobre los Andes\nen el Valle Sagrado, Perú"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "Amanecer en los Andes",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Viajando por las montañas al amanecer\nen los Andes, Perú"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "Cordillera de los Andes",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Flotando hacia Humantay\nen los Andes, Perú",
+      "120": "Llegando al lago Humantay\nen los Andes, Perú"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "Cahuachi en Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Sobrevolando Cahuachi\nen el desierto de Nazca, Perú",
+      "220": "Sobre el desierto de Nazca, Perú"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "Campos de cultivo de Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Volando sobre campos de cultivo\nen Cuzco, Perú"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "Santuario de montaña de Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Sobrevolando el valle del río Apurímac\nen Cuzco, Perú",
+      "144": "Pasando por Waqrapukara\nen Cuzco, Perú",
+      "221": "Sobre el valle del río Apurímac\nen Cuzco, Perú"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "Geoglifo del astronauta de Nazca",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Desierto de Nazca, Perú",
+      "81": "Llegando al geoglifo del astronauta\nen el desierto de Nazca, Perú",
+      "129": "Pasando por el geoglifo del astronauta\nen el desierto de Nazca, Perú"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "Líneas de Nazca, Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Sobre las líneas de Nazca\nen el desierto de Nazca, Perú"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "Geoglifo del loro de Nazca",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Llegando al geoglifo del loro\nen el desierto de Nazca, Perú",
+      "28": "Pasando por el geoglifo del loro\nen el desierto de Nazca, Perú",
+      "200": "Sobrevolando las líneas de Nazca\nen el desierto de Nazca, Perú"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "Montaña de los Siete Colores de Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Viajando por el Valle Rojo\nen los Andes, Perú",
+      "318": "Llegando a Vinicunca\nen los Andes, Perú",
+      "374": "Pasando por Vinicunca\nen los Andes, Perú"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "Valle Rojo de Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Pasando por Vinicunca\nen los Andes, Perú",
+      "245": "Viajando por el Valle Rojo\nen los Andes, Perú"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "Valle fluvial de Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Sobrevolando el río Apurímac\nen Cuzco, Perú"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "Valle Sagrado de Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Pasando por los graneros incas ancestrales\ndel Valle Sagrado, Perú",
+      "96": "Flotando sobre el río Urubamba al atardecer\nen el Valle Sagrado, Perú"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "Terrazas de sal de Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Sobre las minas de sal de Maras\nen Cuzco, Perú"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "Reserva Tres Cañones de Perú",
+    "group": "Perú",
+    "pointsOfInterest": {
+      "0": "Viajando por el río Apurímac\nen la reserva Tres Cañones, Perú",
+      "186": "Llegando al yacimiento arqueológico Taqrachullu\nen la reserva Tres Cañones, Perú",
+      "241": "Pasando por el yacimiento arqueológico Taqrachullu\nen la reserva Tres Cañones, Perú"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "Series y películas",
+    "pointsOfInterest": {
+      "0": "Llegando al estadio Nelson Road\nTed Lasso en Apple TV",
+      "220": "Sobre el estadio Nelson Road\nTed Lasso en Apple TV",
+      "307": "Norte del estadio Nelson Road\nTed Lasso en Apple TV"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Fundación",
+    "group": "Series y películas",
+    "pointsOfInterest": {
+      "0": "Pueblos del planeta Synnax\nFundación en Apple TV"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Planeta prehistórico: La Edad de Hielo",
+    "group": "Series y películas",
+    "pointsOfInterest": {
+      "0": "Una migración de mamuts\nPlaneta prehistórico: La Edad de Hielo en Apple TV"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "Golden Gate Claro (horizontal)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Claro (horizontal)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "Golden Gate Claro (vertical)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Claro (vertical)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "Golden Gate Oscuro (horizontal)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Oscuro (horizontal)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "Golden Gate Oscuro (vertical)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Oscuro (vertical)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "Mac púrpura",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac púrpura"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "Mac azul",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac azul"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "Mac rosa",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac rosa"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "Mac amarillo",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac amarillo"
+    }
   }
 }

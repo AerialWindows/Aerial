@@ -1,7 +1,10 @@
 const videos = structuredClone(electron.videos).map(video => ({
     ...video, pointsOfInterest: electron.videoText(video, 'en').pointsOfInterest
 }));
-let types = ["cityscape", "landscape", "underwater", "space"];
+let types = {
+    cityscape: "Cityscape", landscape: "Landscape", underwater: "Underwater", space: "Space",
+    appletv: "AppleTV Shows", macos: "MacOS screens"
+};
 let timeOfDays = [undefined, "day", "night", "twilight"];
 
 
@@ -30,7 +33,7 @@ function renderVideos() {
                 <div class="w3-cell-row"></div>
                     <div class="w3-container w3-cell">
                         <!--<video src="${videos[i].src.H2641080p}" width="30%"></video>-->
-                        <button onclick="displayVideoModal('${videos[i].src.H2641080p}')">Show Video</button>
+                        <button onclick="displayVideoModal('${videos[i].src.H2641080p || videos[i].src.H2651080p || videos[i].src.H2654k || videos[i].src.H2654k240}')">Show Video</button>
                     </div>
                     <div class="w3-container w3-cell">
                         ID: <span style="color: #9e9e9e">${videos[i].id}</span>
@@ -69,8 +72,8 @@ function displayFilterModal() {
 
 function createTypeSelect(selected, id) {
     let html = `<select id="${id}">`;
-    types.forEach((value, index) => {
-        html += `<option ${value === selected ? "selected" : ""} value="${value}">${value}</option>`
+    Object.entries(types).forEach(([value, label]) => {
+        html += `<option ${value === selected ? "selected" : ""} value="${value}">${label}</option>`;
     })
     html += "</select>";
     return html;

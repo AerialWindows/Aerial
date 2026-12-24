@@ -1297,5 +1297,242 @@
       "215": "In volo sopra Matthes Crest\nnel parco nazionale di Yosemite negli Stati Uniti",
       "396": "In volo verso Tuolumne Meadows\nnel parco nazionale di Yosemite negli Stati Uniti"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "Golden Gate al tramonto",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate al tramonto"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "Golden Gate di giorno",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate di giorno"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "Golden Gate di sera",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate di sera"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "Golden Gate di notte",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate di notte"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "Terrazzamenti antichi del Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo verso Pisac,\nnella Valle Sacra, in Perù",
+      "51": "In volo sugli antichi terrazzamenti agricoli\nnella Valle Sacra, in Perù"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "Granai antichi del Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo verso gli antichi granai inca\nnella Valle Sacra, in Perù",
+      "42": "In volo sugli antichi granai inca nella Valle Sacra, in Perù",
+      "122": "Sopra i campi coltivati ad alta quota\nnella Valle Sacra, in Perù",
+      "177": "Sopra le Ande,\nnella Valle Sacra, in Perù"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "Alba sulle Ande",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo sulla catena montuosa delle Ande\nall’alba, in Perù"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "Ande",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo verso Humantay\nnelle Ande, in Perù",
+      "120": "In volo verso il lago Humantay,\nnelle Ande, in Perù"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "Cahuachi in Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo sopra Cahuachi,\nnel deserto di Nazca, in Perù",
+      "220": "Sopra il deserto di Nazca, in Perù"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "Campi coltivati in Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo sopra campi coltivati a mosaico\nnella regione di Cusco, in Perù"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "Santuario montano in Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo sopra la valle del fiume Apurímac\nnella regione di Cusco, in Perù",
+      "144": "In volo accanto a Waqrapukara\nnella regione di Cusco, in Perù",
+      "221": "Sopra la valle del fiume Apurímac\nnella regione di Cusco, in Perù"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "Geoglifo dell’astronauta di Nazca",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "Deserto di Nazca, in Perù",
+      "81": "In volo verso il geoglifo dell’astronauta\nnel deserto di Nazca, in Perù",
+      "129": "In volo sopra il geoglifo dell’astronauta\nnel deserto di Nazca, in Perù"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "Linee di Nazca in Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "Sopra le linee di Nazca\nnel deserto di Nazca, in Perù"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "Geoglifo del pappagallo di Nazca",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo verso il geoglifo del pappagallo\nnel deserto di Nazca, in Perù",
+      "28": "In volo sopra il geoglifo del pappagallo\nnel deserto di Nazca, in Perù",
+      "200": "In volo sopra le linee di Nazca\nnel Deserto di Nazca, in Perù"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "Montagna Arcobaleno del Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo attraverso la Valle Rossa\nnelle Ande, in Perù",
+      "318": "In volo verso Vinicunca\nnelle Ande, in Perù",
+      "374": "In volo sopra Vinicunca\nnelle Ande, in Perù"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "Valle Rossa del Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo sopra Vinicunca\nnelle Ande, in Perù",
+      "245": "In volo attraverso la Valle Rossa\nnelle Ande, in Perù"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "Valle di fiume in Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo sopra il fiume Apurímac\nnella regione di Cusco, in Perù"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "Valle Sacra del Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo sopra gli antichi granai inca\nnella Valle Sacra, in Perù",
+      "96": "In volo sopra il fiume Urubamba al tramonto\nnella Valle Sacra, in Perù"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "Saline terrazzate del Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo sopra le miniere di sale di Maras\nnella regione di Cusco, in Perù"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "Riserva di Tres Cañones in Perù",
+    "group": "Perù",
+    "pointsOfInterest": {
+      "0": "In volo sopra il fiume Apurímac\nnella riserva di Tres Cañones, in Perù",
+      "186": "In volo verso il sito archeologico di Taqrachullu\nnella riserva di Tres Cañones, in Perù",
+      "241": "In volo sopra il sito archeologico di Taqrachullu\nnella riserva di Tres Cañones, in Perù"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "TV e film",
+    "pointsOfInterest": {
+      "0": "In volo verso lo stadio di Nelson Road\nDa Ted Lasso su Apple TV",
+      "220": "In volo sopra lo stadio di Nelson Road\nDa Ted Lasso su Apple TV",
+      "307": "A nord dello stadio di Nelson Road\nDa Ted Lasso su Apple TV"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Fondazione",
+    "group": "TV e film",
+    "pointsOfInterest": {
+      "0": "Villaggi del pianeta Synnax\nFondazione su Apple TV"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Il pianeta preistorico - Era Glaciale",
+    "group": "TV e film",
+    "pointsOfInterest": {
+      "0": "Una migrazione di mammut\nIl pianeta preistorico -  Era Glaciale su Apple TV"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "Golden Gate Chiaro (orizzontale)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Chiaro (orizzontale)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "Golden Gate Chiaro (verticale)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Chiaro (verticale)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "Golden Gate Scuro (orizzontale)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Scuro (orizzontale)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "Golden Gate Scuro (verticale)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Scuro (verticale)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "Mac viola",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac viola"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "Mac blu",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac blu"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "Mac rosa",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac rosa"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "Mac giallo",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac giallo"
+    }
   }
 }

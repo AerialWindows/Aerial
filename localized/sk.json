@@ -1297,5 +1297,242 @@
       "215": "Prelet nad skalným hrebeňom Matthes Crest\nv Yosemitskom národnom parku v Spojených štátoch",
       "396": "Prelet k oblasti Tuolumne Meadows\nv Yosemitskom národnom parku v Spojených štátoch"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "Golden Gate pri západe slnka",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate pri západe slnka"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "Golden Gate cez deň",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate cez deň"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "Golden Gate večer",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate večer"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "Golden Gate v noci",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate v noci"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "Staroveké terasy v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let smerom k mestečku Pisac\nv Posvätnom údolí, Peru",
+      "51": "Let ponad staroveké terasovité polia\nv Posvätnom údolí, Peru"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "Staroveké sýpky v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let smerom k sýpkam starovekých Inkov\nv Posvätnom údolí, Peru",
+      "42": "Let ponad sýpkami starovekých Inkov\nv Posvätnom údolí, Peru",
+      "122": "Prelet nad vysokohorskými poliami\nv Posvätnom údolí, Peru",
+      "177": "Prelet nad Andami\nv Posvätnom údolí, Peru"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "Úsvit v Andách",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let ponad horami za úsvitu\nv Andách, Peru"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "Andy",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let smerom k hore Humantay\nv Andách, Peru",
+      "120": "Let smerom k jazeru Humantay\nv Andách, Peru"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "Cahuachi v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Prelet nad Cahuachi\nv púšti Nazca, Peru",
+      "220": "Nad púšťou Nazca, Peru"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "Polia v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Prelet nad mozaikovými poliami\nv Cuscu, Peru"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "Horská svätyňa v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let ponad údolím rieky Apurímac\nv Cuscu, Peru",
+      "144": "Prelet okolo náleziska Waqrapukara\nv Cuscu, Peru",
+      "221": "Prelet nad údolím rieky Apurímac\nv Cuscu, Peru"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "Geoglyf Astronaut na púšti Nazca",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Púšť Nazca, Peru",
+      "81": "Let smerom ku geoglyfu Astronaut\nv púšti Nazca, Peru",
+      "129": "Prelet okolo geoglyfu Astronaut\nv púšti Nazca, Peru"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "Línie Nazca v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Prelet nad líniami Nazca\nv púšti Nazca, Peru"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "Geoglyf Papagáj na púšti Nazca",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let smerom ku geoglyfu Papagáj\nv púšti Nazca, Peru",
+      "28": "Prelet okolo geoglyfu Papagáj\nv púšti Nazca, Peru",
+      "200": "Prelet nad líniami Nazca\nv púšti Nazca, Peru"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "Dúhová hora v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let cez Červené údolie\nv Andách, Peru",
+      "318": "Let smerom k hore Vinicunca\nv Andách, Peru",
+      "374": "Prelet okolo hory Vinicunca\nv Andách, Peru"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "Červené údolie v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Prelet okolo hory Vinicunca\nv Andách, Peru",
+      "245": "Let cez Červené údolie\nv Andách, Peru"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "Riečne údolie v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Prelet nad riekou Apurímac\nv Cuscu, Peru"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "Posvätné údolie v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Prelet okolo sýpok starovekých Inkov\nv Posvätnom údolí, Peru",
+      "96": "Let ponad riekou Urubamba pri západe slnka\nv Posvätnom údolí, Peru"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "Soľné terasy v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Prelet nad soľnými baňami Maras\nv Cuscu, Peru"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "Rezervácia Tres Cañones v Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Let nad riekou Apurímac\nv rezervácii Tres Cañones, Peru",
+      "186": "Let smerom k archeologickému nálezisku Taqrachullu\nv rezervácii Tres Cañones, Peru",
+      "241": "Prelet okolo archeologického náleziska Taqrachullu\nv rezervácii Tres Cañones, Peru"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "TV a filmy",
+    "pointsOfInterest": {
+      "0": "Príchod k štadiónu Nelson Road\nTed Lasso na Apple TV",
+      "220": "Nad štadiónom Nelson Road\nTed Lasso na Apple TV",
+      "307": "Severne od štadióna Nelson Road\nTed Lasso na Apple TV"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Nadácia",
+    "group": "TV a filmy",
+    "pointsOfInterest": {
+      "0": "Osady na planéte Synnax\nNadácia na Apple TV"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Prehistorická planéta: Doba ľadová",
+    "group": "TV a filmy",
+    "pointsOfInterest": {
+      "0": "Migrácia mamutov\nPrehistorická planéta: Doba ľadová na Apple TV"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "Golden Gate Svetlý (na šírku)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Svetlý (na šírku)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "Golden Gate Svetlý (na výšku)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Svetlý (na výšku)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "Golden Gate Tmavý (na šírku)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Tmavý (na šírku)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "Golden Gate Tmavý (na výšku)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Tmavý (na výšku)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "Fialový Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Fialový Mac"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "Modrý Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Modrý Mac"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "Ružový Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Ružový Mac"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "Žltý Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Žltý Mac"
+    }
   }
 }

@@ -11,12 +11,15 @@ PROJECT = pathlib.Path(__file__).resolve().parent.parent
 ARCHIVES = [
     'resources.tar', 'resources-13.tar', 'resources-15.tar', 'resources-16.tar',
     'resources-14-0.tar', 'resources-14-0-10.tar', 'resources-14-1-0.tar',
-    'resources-15-0-2.tar', 'resources-26-4-1.tar', 'resources-atv-23J-2.tar'
+    'resources-15-0-2.tar', 'resources-26-4-1.tar', 'resources-atv-23J-2.tar',
+    'resources-27-0-1.tar', 'cinematic.tar'
 ]
 MAC_BASE = 'https://sylvan.apple.com/itunes-assets/Aerials126/v4/82/2e/34/822e344c-f5d2-878c-3d56-508d5b09ed61/'
+CINEMATIC_URL = 'https://apps.mzstatic.com/content/ce5404a94b4f4ddb9b737c44ae73c0c1/cinematic.jetpack'
 GROUP_KEYS = {
     'ISS (Space)': 'AerialCategorySpace', 'Undersea': 'AerialCategoryUnderwater',
-    'New York City': 'AerialSubcategoryCitiesNewYork'
+    'New York City': 'AerialSubcategoryCitiesNewYork',
+    'AppleTV Shows': 'CinematicCategoryTVAndMovies', 'MacOS screens': 'AerialCategoryMac'
 }
 
 
@@ -74,6 +77,9 @@ def read_archives(directory):
     # Old catalogs called Brazilian Portuguese simply pt.
     for key, value in strings.pop('pt', {}).items():
         strings.setdefault('pt-BR', {}).setdefault(key, value)
+    # US Spanish uses the existing Latin American Spanish locale.
+    for key, value in strings.pop('es-US', {}).items():
+        strings.setdefault('es-419', {}).setdefault(key, value)
     return assets, strings, inventory
 
 
@@ -193,7 +199,7 @@ def import_localizations(videos_path, archive_dir, output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--archives', type=pathlib.Path, required=True, help='Directory containing the ten Apple tar archives')
+    parser.add_argument('--archives', type=pathlib.Path, required=True, help='Directory containing the Apple resource tar archives')
     parser.add_argument('--videos', type=pathlib.Path, default=PROJECT / 'videos.json')
     parser.add_argument('--output', type=pathlib.Path, default=PROJECT / 'localized')
     parser.add_argument('--download', action='store_true', help='Download missing public archives using TLS verification')
@@ -203,10 +209,19 @@ def main():
         for name in ARCHIVES:
             path = args.archives / name
             if not path.exists():
-                base = MAC_BASE if name in ARCHIVES[4:9] else 'https://sylvan.apple.com/Aerials/'
                 print(f'Downloading {name}')
-                with urllib.request.urlopen(base + name, timeout=90) as response:
-                    path.write_bytes(response.read())
+                if name == 'cinematic.tar':
+                    request = urllib.request.Request(CINEMATIC_URL, headers={'User-Agent': 'idleassetsd/1.0'})
+                    with urllib.request.urlopen(request, timeout=90) as response:
+                        data = response.read()
+                    offset = data.find(b'PaxHeader/currentdir')
+                    if offset < 0:
+                        raise ValueError('Cinematic jetpack does not contain the expected TAR header')
+                    path.write_bytes(data[offset:])
+                else:
+                    base = MAC_BASE if name in ARCHIVES[4:9] or name == 'resources-27-0-1.tar' else 'https://sylvan.apple.com/Aerials/'
+                    with urllib.request.urlopen(base + name, timeout=90) as response:
+                        path.write_bytes(response.read())
     import_localizations(args.videos, args.archives, args.output)
 
 
