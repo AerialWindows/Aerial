@@ -1263,7 +1263,7 @@
       "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaAstronautGeoglyph_SDR_HD_1920x1080_HEVC.mov",
       "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaAstronautGeoglyph_SDR_UHD_3840x2160_HEVC.mov"
     },
-    "timeOfDay": "day"
+    "timeOfDay": "twilight"
   },
   {
     "id": "1752F319-A6EA-442C-A5E7-38BF5ABFD737",
@@ -2085,7 +2085,8 @@
     "src": {
       "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/TedLasso_NelsonRoad_Stadium_v090_SDR_HD_1920x1080_HEVC.mov",
       "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/TedLasso_NelsonRoad_Stadium_v090_SDR_UHD_3840x2160_HEVC.mov"
-    }
+    },
+    "timeOfDay": "night"
   },
   {
     "id": "20BF1226-C110-4F7A-A493-CE2DCF2B8F18",
@@ -2095,7 +2096,8 @@
     "src": {
       "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/Foundation_Synnax_v02_SDR_HD_1920x1080_HEVC_v2.mov",
       "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/Foundation_Synnax_v02_SDR_UHD_3840x2160_HEVC_v2.mov"
-    }
+    },
+    "timeOfDay": "twilight"
   },
   {
     "id": "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8",
@@ -2105,7 +2107,8 @@
     "src": {
       "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/PHPIceAge_Mammoths_v01_SDR_HD_1920x1080_HEVC.mov",
       "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/PHPIceAge_Mammoths_v01_SDR_UHD_3840x2160_HEVC.mov"
-    }
+    },
+    "timeOfDay": "day"
   },
   {
     "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
@@ -2114,7 +2117,8 @@
     "type": "macos",
     "src": {
       "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_LM_H_v063_240fps-TSA.mov"
-    }
+    },
+    "timeOfDay": "day"
   },
   {
     "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
@@ -2123,7 +2127,8 @@
     "type": "macos",
     "src": {
       "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_LM_V_v016_40fps-TSA.mov"
-    }
+    },
+    "timeOfDay": "day"
   },
   {
     "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
@@ -2132,7 +2137,8 @@
     "type": "macos",
     "src": {
       "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_DM_H_v062_240fps-TSA.mov"
-    }
+    },
+    "timeOfDay": "day"
   },
   {
     "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
@@ -2141,7 +2147,8 @@
     "type": "macos",
     "src": {
       "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_DM_V_v016_240fps-TSA.mov"
-    }
+    },
+    "timeOfDay": "day"
   },
   {
     "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
@@ -2150,7 +2157,8 @@
     "type": "macos",
     "src": {
       "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/Silver_Comp_2x_Crop_v0041_4xFRC_sdr_4k_rate10000_240p_t3524_grover74_tsa.mov"
-    }
+    },
+    "timeOfDay": "day"
   },
   {
     "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
@@ -2159,7 +2167,8 @@
     "type": "macos",
     "src": {
       "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/Blue_Comp_2x_Crop_v0041_4xFRC_sdr_4k_rate10000_240p_t3524_grover74_tsa.mov"
-    }
+    },
+    "timeOfDay": "day"
   },
   {
     "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
@@ -2168,7 +2177,8 @@
     "type": "macos",
     "src": {
       "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/Pink_Comp_2x_Crop_v0041_4xFRC_sdr_4k_rate10000_240p_t3524_grover74_tsa.mov"
-    }
+    },
+    "timeOfDay": "day"
   },
   {
     "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
@@ -2177,6 +2187,7 @@
     "type": "macos",
     "src": {
       "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/Yellow_Comp_2x_Crop_v0041_4xFRC_sdr_4k_rate10000_240p_t3524_grover74_tsa.mov"
-    }
+    },
+    "timeOfDay": "day"
   }
 ]
