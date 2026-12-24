@@ -11,11 +11,17 @@ let videoHistory = [];
 let historyIndex = -1;
 let screenNumber = null;
 let blackScreen = false;
-let poiTimeout = [];
+let textVideo;
+let textPlayer;
+let captions = [];
 let currentPlayer = 0;
 let generation = 0;
 let syncState;
 let syncTimer;
+let syncWatchdog;
+let syncProgressWatchdog;
+let lastSyncProgress;
+let following = electron.syncFollower;
 let preparingVideo = false;
 let nextTimer;
 let preparationTimer;
@@ -24,6 +30,8 @@ let transitionFrame;
 let activeTransition;
 let recoveryPending = false;
 const preparationLead = 10000;
+const syncSilenceTimeout = 5000;
+const syncProgressTimeout = 15000;
 const easierTransitions = electron.store.get('easierTransitions') === true;
 const duration = electron.store.get('transitionType') === 'none'
     ? 0 : Math.max(0, Number(electron.store.get('videoTransitionLength')) || 0);
@@ -91,7 +99,7 @@ function prepareNext(id = null, skipSources = []) {
     resetLayer(player);
     job.promise = (async () => {
         const requestedId = id || videoHistory[historyIndex + 1];
-        job.id = electron.syncFollower ? id : await electron.ipcRenderer.invoke('newVideoId', requestedId
+        job.id = following ? id : await electron.ipcRenderer.invoke('newVideoId', requestedId
             ? {lastPlayed: currentlyPlaying, requestedId} : currentlyPlaying);
         if (job.cancelled || blackScreen) {
             throw new Error('Playback cancelled');
@@ -112,7 +120,7 @@ function prepareNext(id = null, skipSources = []) {
 }
 
 function scheduleNext() {
-    if (electron.syncFollower) return;
+    if (following) return;
     clearTimeout(nextTimer);
     clearTimeout(preparationTimer);
     const player = containers[currentPlayer];
@@ -124,7 +132,13 @@ function scheduleNext() {
     }
 }
 
-// Opacity transitions use browser animations; masks update only during a transition.
+function synchronizedTime(state, player) {
+    const elapsed = state.paused || !Number.isFinite(state.sampledAt)
+        ? 0 : Math.max(0, Date.now() - state.sampledAt) / 1000;
+    return Math.min(player.duration || Infinity, state.time + elapsed * player.playbackRate);
+}
+
+// Independent opacity transitions use browser animations; mirrored transitions share a wall-clock timeline.
 function transitionTo(target, token) {
     const skipStartupTransition = electron.windowPreview && !textRevealed;
     const outgoing = containers[currentPlayer];
@@ -140,14 +154,18 @@ function transitionTo(target, token) {
         direction = (type === 'circle' || type === 'fadeCircle')
             ? (Math.random() < 0.5 ? 'normal' : 'reverse') : directions[randomInt(0, directions.length)];
     }
-    if (electron.syncLeader) {
-        syncState = {id: currentlyPlaying, sequence: token, type, direction, time: incoming.currentTime};
-        electron.ipcRenderer.send('syncVideo', syncState);
-    } else if (electron.syncFollower) {
+    if (following) {
         ({type, direction} = syncState);
-        if (incoming.currentTime !== syncState.time) incoming.currentTime = syncState.time;
+        incoming.currentTime = synchronizedTime(syncState, incoming);
     }
     const singleVideo = easierTransitions || type === 'dipToBlack' || type === 'none';
+    const visualDuration = type === 'none' ? 0 : duration;
+    if (electron.syncLeader) {
+        syncState = {id: currentlyPlaying, sequence: token, type, direction,
+            startAt: Date.now() + (visualDuration ? 250 : 0), time: incoming.currentTime};
+        electron.ipcRenderer.send('syncVideo', syncState);
+    }
+    const timeline = (following || electron.syncLeader) && Number.isFinite(syncState?.startAt) ? syncState : null;
     const angles = {left: 'to right', right: 'to left', top: 'to bottom', bottom: 'to top',
         'top-left': 'to bottom right', 'top-right': 'to bottom left',
         'bottom-left': 'to top right', 'bottom-right': 'to top left'};
@@ -197,6 +215,8 @@ function transitionTo(target, token) {
         function updateText() {
             if (!settled && !textUpdated) {
                 textUpdated = true;
+                textVideo = currentlyPlaying;
+                textPlayer = incoming;
                 drawDynamicText();
             }
         }
@@ -206,6 +226,13 @@ function transitionTo(target, token) {
             }
             if (singleVideo) {
                 outgoing.pause();
+            }
+            if (timeline) {
+                const playAt = timeline.startAt + (singleVideo ? visualDuration / 2 : 0);
+                const elapsed = Math.max(0, Date.now() - playAt) / 1000;
+                incoming.currentTime = Math.min(incoming.duration || Infinity,
+                    Math.max(incoming.currentTime, elapsed * incoming.playbackRate));
+                updateCaptions();
             }
             playPromise = new Promise((resolvePlay, rejectPlay) => {
                 playDeadline = setTimeout(() => rejectPlay(new Error('Video did not start')), 10000);
@@ -281,6 +308,11 @@ function transitionTo(target, token) {
             if (settled) {
                 return;
             }
+            if (timeline && visualDuration) {
+                started = performance.now() + timeline.startAt - Date.now();
+                tick(performance.now());
+                return;
+            }
             started = performance.now();
             if (!duration || type === 'none') {
                 updateText();
@@ -326,7 +358,21 @@ function transitionTo(target, token) {
                 fail(new Error('Playback cancelled'));
                 return;
             }
+            if (now < started) {
+                transitionFrame = requestAnimationFrame(tick);
+                return;
+            }
             const progress = Math.min(1, (now - started) / duration);
+            if (timeline) {
+                if (type === 'dipToBlack') {
+                    outgoing.style.opacity = String(Math.max(0, 1 - progress * 2));
+                    incoming.style.opacity = String(Math.max(0, progress * 2 - 1));
+                } else if (type === 'dissolve' || !types.includes(type)) {
+                    incoming.style.opacity = String(progress);
+                } else {
+                    incoming.style.opacity = '1';
+                }
+            }
             if (progress >= 0.33) {
                 updateText();
             }
@@ -353,7 +399,7 @@ function transitionTo(target, token) {
                 finish();
             }
         }
-        if (singleVideo) {
+        if (timeline || singleVideo) {
             beginVisual();
         } else {
             startIncoming();
@@ -363,7 +409,7 @@ function transitionTo(target, token) {
 }
 
 async function newVideo(recover = false, navigationIndex = null, fromLeader = false) {
-    if (blackScreen || (electron.syncFollower && !fromLeader && !recover)) {
+    if (blackScreen || (following && !fromLeader && !recover)) {
         return;
     }
     if (!recover && navigationIndex === null && historyIndex < videoHistory.length - 1) {
@@ -373,18 +419,23 @@ async function newVideo(recover = false, navigationIndex = null, fromLeader = fa
     stopFrameSample();
     health = null;
     stopTransition();
+    if (textPlayer && textPlayer !== containers[currentPlayer]) {
+        textPlayer = containers[currentPlayer];
+        textVideo = displayedVideo;
+        drawDynamicText();
+    }
     clearTimeout(nextTimer);
     clearTimeout(preparationTimer);
     // A second skip can interrupt an active transition. Its spare is no longer usable.
     if (recover || preparingVideo || navigationIndex !== null
-        || (electron.syncFollower && preparation?.id !== syncState.id)) {
+        || (following && preparation?.id !== syncState.id)) {
         discardPreparation();
     }
     preparingVideo = true;
     if (!recover) {
         failedSources = [];
     }
-    const forcedId = electron.syncFollower ? syncState.id : navigationIndex !== null ? videoHistory[navigationIndex] : null;
+    const forcedId = following ? syncState.id : navigationIndex !== null ? videoHistory[navigationIndex] : null;
     const job = preparation || prepareNext(recover ? currentlyPlaying : forcedId, recover ? failedSources : []);
     const player = containers[job.target];
     resetLayer(containers[currentPlayer]);
@@ -443,7 +494,7 @@ async function newVideo(recover = false, navigationIndex = null, fromLeader = fa
 
 let failedSources = [];
 function recoverPlayback() {
-    if (preparingVideo || recoveryPending || blackScreen || (electron.syncFollower && !syncState)) {
+    if (preparingVideo || recoveryPending || blackScreen || (following && !syncState)) {
         return;
     }
     recoveryPending = true;
@@ -547,8 +598,8 @@ const healthInterval = setInterval(() => {
 }, 3000);
 
 function drawDynamicText() {
-    poiTimeout = clearTimeouts(poiTimeout);
-    const video = videosById.get(currentlyPlaying);
+    captions = [];
+    const video = videosById.get(textVideo);
 
     //exit the function if no video info is found
     if (!video) {
@@ -565,12 +616,12 @@ function drawDynamicText() {
             const textArea = $(`#${position}-${i}`);
             if (line.type === "information") {
                 textArea.attr('dir', 'auto');
-                if (line.infoType === "poi" && position !== "random") {
-                    if (videoInfo["pointsOfInterest"] !== undefined) {
-                        changePOI(position, i, -1, videoInfo["pointsOfInterest"]);
-                    } else {
-                        changePOI(position, i, -1, {"0": ""});
-                    }
+                if (line.infoType === "poi") {
+                    const points = Object.entries(videoInfo.pointsOfInterest || {})
+                        .map(([time, text]) => [Number(time), text])
+                        .filter(([time]) => Number.isFinite(time))
+                        .sort((a, b) => a[0] - b[0]);
+                    captions.push({position, line: i, points});
                 } else {
                     textArea.text(videoInfo[line.infoType]);
                 }
@@ -578,27 +629,24 @@ function drawDynamicText() {
             }
         }
     }
+    updateCaptions();
 }
 
-function changePOI(position, line, currentPOI, poiList) {
-    let poiS = Object.keys(poiList);
-    for (let i = 0; i < poiS.length; i++) {
-        if (Number(poiS[i]) > currentPOI) {
-            $(`#${position}-${line}`).attr('dir', 'auto').text(poiList[poiS[i]]);
-            if (i < poiS.length - 1) {
-                const rate = videoPlayback.speed(currentlyPlaying);
-                poiTimeout.push(setTimeout(changePOI, (Number(poiS[i + 1]) - Number(poiS[i])) * 1000 / rate || 0, position, line, poiS[i], poiList));
-            }
-            break;
+function updateCaptions() {
+    if (blackScreen || !textPlayer) return;
+    for (const caption of captions) {
+        const point = caption.points.findLast(([time]) => time <= textPlayer.currentTime);
+        const value = point?.[1] ?? '';
+        if (value !== caption.value) {
+            caption.value = value;
+            $('#' + caption.position + '-' + caption.line).attr('dir', 'auto').text(value);
         }
     }
 }
 
-function clearTimeouts(arr) {
-    for (let i = 0; i < arr.length; i++) {
-        clearTimeout(arr[i]);
-    }
-    return [];
+for (const player of containers) {
+    player.addEventListener('timeupdate', updateCaptions);
+    player.addEventListener('seeked', updateCaptions);
 }
 
 function runClock(position, line, timeString) {
@@ -831,22 +879,72 @@ function randomInt(min, max) {
 }
 
 
-if (electron.syncFollower) {
+function stopFollowing() {
+    clearTimeout(syncWatchdog);
+    clearTimeout(syncProgressWatchdog);
+    if (blackScreen || !following) return;
+    following = false;
+    if (preparingVideo) {
+        newVideo();
+    } else {
+        discardPreparation();
+        const player = containers[currentPlayer];
+        if (!displayedVideo || player.ended || player.paused) {
+            newVideo();
+        } else {
+            scheduleNext();
+        }
+    }
+}
+
+function resetSyncWatchdog() {
+    clearTimeout(syncWatchdog);
+    syncWatchdog = setTimeout(stopFollowing, syncSilenceTimeout);
+}
+
+function resetSyncProgressWatchdog() {
+    clearTimeout(syncProgressWatchdog);
+    syncProgressWatchdog = setTimeout(stopFollowing, syncProgressTimeout);
+}
+
+if (following) {
+    resetSyncWatchdog();
+    resetSyncProgressWatchdog();
     electron.ipcRenderer.on('syncVideo', state => {
         if (blackScreen) return;
+        if (following) resetSyncWatchdog();
         if (state.preload) {
-            if (!preparingVideo && videosById.has(state.preload)) prepareNext(state.preload);
+            if (following && !preparingVideo && videosById.has(state.preload)) {
+                if (preparation?.id !== state.preload) discardPreparation();
+                prepareNext(state.preload);
+            }
             return;
         }
         if (!videosById.has(state.id) || !Number.isFinite(state.time) || state.time < 0) return;
-        const changed = state.sequence !== syncState?.sequence;
+        // Heartbeats and repeated samples prove the renderer is alive, but only
+        // advancing media or a new transition proves playback is making progress.
+        const progressed = state.sequence !== lastSyncProgress?.sequence
+            || state.id !== lastSyncProgress?.id
+            || state.time > lastSyncProgress.time + 0.025;
+        if (progressed) {
+            lastSyncProgress = state;
+            resetSyncProgressWatchdog();
+        }
+        if (!following && !progressed) return;
+        const changed = !following || state.sequence !== syncState?.sequence;
+        if (!following) {
+            following = true;
+            resetSyncWatchdog();
+        }
         syncState = state;
         if (changed) {
             newVideo(false, null, true);
         } else if (!preparingVideo && displayedVideo === state.id) {
             const player = containers[currentPlayer];
-            if (!player.seeking && Math.abs(player.currentTime - state.time) > 0.15) {
-                player.currentTime = state.time;
+            const time = synchronizedTime(state, player);
+            if (!player.seeking && Math.abs(player.currentTime - time) > 0.15) {
+                player.currentTime = time;
+                updateCaptions();
             }
             if (state.paused && !player.paused) player.pause();
             if (!state.paused && player.paused && !player.ended) player.play().catch(recoverPlayback);
@@ -855,11 +953,15 @@ if (electron.syncFollower) {
 } else {
     newVideo();
     if (electron.syncLeader) {
-        // A late or stalled monitor can rejoin even if it missed the initial transition.
         syncTimer = setInterval(() => {
-            if (!syncState || preparingVideo || blackScreen || syncState.id !== displayedVideo) return;
-            const player = containers[currentPlayer];
-            electron.ipcRenderer.send('syncVideo', {...syncState, time: player.currentTime, paused: player.paused});
+            if (blackScreen) return;
+            if (syncState && (activeTransition || displayedVideo === syncState.id)) {
+                const player = containers[activeTransition ? preparation.target : currentPlayer];
+                electron.ipcRenderer.send('syncVideo', {...syncState, time: player.currentTime,
+                    paused: player.paused, sampledAt: Date.now()});
+            } else {
+                electron.ipcRenderer.send('syncVideo', {heartbeat: true});
+            }
         }, 500);
     }
 }
@@ -877,6 +979,8 @@ electron.ipcRenderer.on('blankTheScreen', () => {
     stopFrameSample();
     clearInterval(healthInterval);
     clearInterval(syncTimer);
+    clearTimeout(syncWatchdog);
+    clearTimeout(syncProgressWatchdog);
     clearInterval(randomInterval);
     clearTimeout(randomTimer);
     displayText.positionList.forEach(clearClocks);
@@ -884,7 +988,7 @@ electron.ipcRenderer.on('blankTheScreen', () => {
     clearTimeout(nextTimer);
     clearTimeout(preparationTimer);
     discardPreparation();
-    poiTimeout = clearTimeouts(poiTimeout);
+    captions = [];
     containers.forEach(player => {
         videoPlayback.cancel(player);
         player.pause();
