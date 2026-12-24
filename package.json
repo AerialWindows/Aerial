@@ -26,19 +26,19 @@
   },
   "homepage": "https://github.com/AerialWindows/Aerial#readme",
   "devDependencies": {
-    "electron": "^45.2.1",
-    "electron-builder": "26.15.6"
+    "electron": "^45.8.2",
+    "electron-builder": "26.18.0"
   },
   "dependencies": {
     "auto-launch": "^5.0.6",
     "electron-store": "^12.0.0",
-    "electron-updater": "^6.8.11",
+    "electron-updater": "^6.8.12",
     "ffmpeg-static": "^5.3.0",
     "font-list-universal": "^1.0.0",
+    "js-yaml": "^4.3.0",
     "json-beautify": "^2.0.0",
-    "semver": "^7.8.5",
-    "suncalc": "^2.1.1",
-    "js-yaml": "^4.3.0"
+    "semver": "^7.8.6",
+    "suncalc": "^2.1.1"
   },
   "build": {
     "appId": "com.electron.aerial",
@@ -88,5 +88,15 @@
         "repo": "Aerial"
       }
     ]
+  },
+  "overrides": {
+    "app-builder-lib": {
+      "semver@~7.7.3": "$semver"
+    },
+    "electron-updater": {
+      "semver@~7.7.3": "$semver"
+    },
+    "minimatch@9 - 10": "^11.0.22",
+    "tar@7": "^8.2.0"
   }
 }
