@@ -84,6 +84,8 @@ module.exports = function initializePreload() {
 
     // Expose protected methods from node modules
     contextBridge.exposeInMainWorld("electron", {
+            syncLeader: process.argv.includes('--aerial-leader'),
+            syncFollower: process.argv.includes('--aerial-follower'),
             windowPreview: process.argv.includes('--aerial-window-preview'),
             embeddedPreview: process.argv.includes('--aerial-embedded-preview'),
             get systemLanguages() {
@@ -106,16 +108,16 @@ module.exports = function initializePreload() {
                 send: (channel, data) => {
                     // whitelist channels
                     let validChannels = ["openFullscreenPreview", "restartForUpdate", "checkForUpdates", "quitApp", "keyPress", "updateCache", "deleteCache", "openCache", "selectCustomLocation", "selectCacheLocation", "refreshCache", "openPreview", "refreshConfig", "resetConfig", "updateLocation", "openConfigFolder", "selectFile", "openInfoEditor", "newGlobalShortcut", "consoleLog"];
-                    if (channel === 'videoPlaybackState' || validChannels.includes(channel)) {
+                    if (channel === 'videoPlaybackState' || channel === 'syncVideo' || validChannels.includes(channel)) {
                         ipcRenderer.send(channel, data);
                     }
                 },
                 on: (channel, func) => {
-                    let validChannels = ["configAccentChanged", "updateStatus", "displaySettings", "newCustomVideos", "newVideo", "previousVideo", "blankTheScreen", "showWelcome", "showUpdated", "updateAttribute", "screenNumber"];
+                    let validChannels = ["configAccentChanged", "updateStatus", "displaySettings", "newCustomVideos", "newVideo", "previousVideo", "blankTheScreen", "showWelcome", "showUpdated", "updateAttribute", "syncVideo", "screenNumber"];
                     if (validChannels.includes(channel)) {
                         // Deliberately strip event as it includes `sender`
                         ipcRenderer.on(channel, (event, ...args) => {
-                            settings.invalidate();
+                            if (channel !== 'syncVideo') settings.invalidate();
                             func(...args);
                         });
                     }

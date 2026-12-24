@@ -51,13 +51,13 @@ function renderer(type = 'dissolve', direction = 'left', easierTransitions, over
         clearTimeout(id) { timers.delete(id); },
         setInterval(callback) { intervals.push(callback); return intervals.length; },
         clearInterval(id) { if (id) { intervals[id - 1] = () => {}; } },
-        Date: class extends Date { getMilliseconds() { return 0; } },
+        Date: class extends Date { static now() { return now; } getMilliseconds() { return 0; } },
         localizedDateTime: () => ({format: () => "12:34"}),
         requestAnimationFrame(callback) { const id = ++sequence; frames.set(id, callback); return id; },
         cancelAnimationFrame(id) { frames.delete(id); },
         document: {body: {style: {}}, getElementById: id => id === 'video' ? players[0] : id === 'video2' ? players[1] : id === 'textDisplayArea' ? textOverlay : {style: {}}, addEventListener() {}},
         $: selector => ({...chain, html(value) { control.htmlWrites.push({selector, value}); return chain; }}),
-        electron: {videoText: video => video, videos: [{id: 'sample'}], store: {get: key => settings[key]},
+        electron: {syncLeader: overrides.syncLeader, syncFollower: overrides.syncFollower, videoText: video => video, videos: [{id: 'sample'}], store: {get: key => settings[key]},
             ipcRenderer: {invoke: async () => { control.selections++; return 'sample'; },
                 send(channel, data) { control.messages.push({channel, data}); },
                 on: (name, callback) => { events[name] = callback; }}},
@@ -106,7 +106,183 @@ async function flush() {
     }
 }
 
-test('information overlays and caption timers use localized video text', async () => {
+test('mirror follows skips, repeated IDs and drift without choosing or advancing on its own', async () => {
+    const leader = renderer('none', 'left', false, {syncLeader: true});
+    const follower = renderer('none', 'left', false, {syncFollower: true});
+    let sent = 0;
+    async function relay() {
+        await flush();
+        for (const {channel, data} of leader.control.messages.slice(sent)) {
+            if (channel === 'syncVideo') follower.events.syncVideo(data);
+        }
+        sent = leader.control.messages.length;
+        await flush();
+    }
+    await relay();
+    assert.equal(follower.players[1].paused, false);
+    leader.players[1].currentTime = 22;
+    leader.intervals.at(-1)();
+    await relay();
+    assert.equal(follower.players[1].currentTime, 22);
+    follower.players[1].currentTime = 22.04;
+    leader.intervals.at(-1)();
+    await relay();
+    assert.equal(follower.players[1].currentTime, 22.04);
+    follower.players[1].listeners.ended();
+    follower.events.newVideo();
+    await follower.tick(4000);
+    assert.equal(follower.loads.length, 1);
+    leader.events.newVideo();
+    await relay();
+    assert.equal(follower.players[0].paused, false);
+    assert.equal(follower.control.selections, 0);
+    follower.events.blankTheScreen();
+    leader.events.newVideo();
+    await relay();
+    assert.ok(follower.players.every(p => p.paused));
+});
+
+test('follower resumes independent playback during a silent leader and rejoins when it returns', async () => {
+    const r = renderer('none', 'left', false, {syncFollower: true});
+    r.events.syncVideo({sequence: 1, id: 'sample', time: 10, type: 'none'});
+    await flush();
+    await r.tick(4000);
+    r.events.syncVideo({heartbeat: true});
+    await r.tick(8000);
+    assert.equal(r.control.selections, 0);
+    await r.tick(9000);
+    r.events.newVideo();
+    await flush();
+    assert.equal(r.control.selections, 1);
+    assert.equal(r.players[0].paused, false);
+    r.events.syncVideo({sequence: 1, id: 'sample', time: 10, type: 'none'});
+    await flush();
+    assert.equal(r.players[0].paused, false);
+    r.events.syncVideo({sequence: 1, id: 'sample', time: 35, type: 'none'});
+    await flush();
+    assert.equal(r.players[1].currentTime, 35);
+    assert.equal(r.players[1].paused, false);
+    assert.equal(r.players[0].paused, true);
+    r.events.newVideo();
+    await flush();
+    assert.equal(r.control.selections, 1);
+});
+
+test('heartbeats from a leader stuck at startup cannot suppress independent playback', async () => {
+    const r = renderer('none', 'left', false, {syncFollower: true});
+    for (let time = 1000; time < 15000; time += 1000) {
+        await r.tick(time);
+        r.events.syncVideo({heartbeat: true});
+    }
+    assert.equal(r.control.selections, 0);
+    await r.tick(15000);
+    assert.equal(r.control.selections, 1);
+    assert.equal(r.players[1].paused, false);
+    r.events.syncVideo({heartbeat: true});
+    await flush();
+    assert.equal(r.players[1].paused, false);
+    r.events.syncVideo({sequence: 1, id: 'sample', time: 20, type: 'none'});
+    await flush();
+    assert.equal(r.players[0].currentTime, 20);
+    assert.equal(r.players[0].paused, false);
+    assert.equal(r.control.selections, 1);
+});
+
+test('repeated playback samples cannot keep a stalled leader in control', async () => {
+    const r = renderer('none', 'left', false, {syncFollower: true});
+    const state = {sequence: 1, id: 'sample', time: 15, type: 'none'};
+    r.events.syncVideo(state);
+    await flush();
+    for (let time = 1000; time < 15000; time += 1000) {
+        await r.tick(time);
+        r.events.syncVideo({...state, sampledAt: time});
+    }
+    await r.tick(15000);
+    r.events.newVideo();
+    await flush();
+    assert.equal(r.control.selections, 1);
+    r.events.syncVideo({...state, sampledAt: 15000});
+    await flush();
+    assert.equal(r.players[0].paused, false);
+    r.events.syncVideo({...state, sequence: 2, time: 0});
+    await flush();
+    assert.equal(r.players[1].paused, false);
+    assert.equal(r.control.selections, 1);
+});
+
+test('advancing playback samples keep the follower synchronized beyond the progress deadline', async () => {
+    const r = renderer('none', 'left', false, {syncFollower: true});
+    const state = {sequence: 1, id: 'sample', time: 0, type: 'none'};
+    r.events.syncVideo(state);
+    await flush();
+    for (let time = 1000; time <= 30000; time += 1000) {
+        await r.tick(time);
+        r.events.syncVideo({...state, time: time / 1000, sampledAt: time});
+    }
+    r.events.newVideo();
+    await flush();
+    assert.equal(r.control.selections, 0);
+    assert.equal(r.players[1].currentTime, 30);
+});
+
+test('late follower catches up to the shared dissolve instead of starting a new fade', async () => {
+    const leader = renderer('dissolve', 'left', false, {syncLeader: true});
+    const follower = renderer('dissolve', 'left', false, {syncFollower: true});
+    await flush();
+    const state = leader.control.messages.find(message => message.data?.startAt !== undefined).data;
+    follower.control.holdLoads = true;
+    follower.events.syncVideo(state);
+    await flush();
+    await leader.tick(1250);
+    await follower.tick(1250);
+    follower.control.pendingLoads.shift()();
+    await flush();
+    assert.equal(leader.players[1].style.opacity, '0.5');
+    assert.equal(follower.players[1].style.opacity, '0.5');
+    assert.equal(follower.players[1].currentTime, 1);
+    await leader.tick(2250);
+    await follower.tick(2250);
+    assert.equal(leader.players[1].style.opacity, '1');
+    assert.equal(follower.players[1].style.opacity, '1');
+});
+
+test('follower starts normal playback even if no leader message arrives', async () => {
+    const r = renderer('none', 'left', false, {syncFollower: true});
+    await r.tick(5000);
+    assert.equal(r.control.selections, 1);
+    assert.equal(r.players[1].paused, false);
+});
+
+test('follower caption follows drift correction in both directions', async () => {
+    const r = renderer('none', 'left', false, {syncFollower: true, displayText: {
+        positionList: ['bottomLeft'], bottomLeft: [{type: 'information', infoType: 'poi'}], random: []
+    }});
+    r.context.electron.videoText = () => ({pointsOfInterest: {'0': 'First', '5': 'Second', '10': 'Third'}});
+    r.events.syncVideo({sequence: 1, id: 'sample', time: 6, type: 'none'});
+    await flush();
+    assert.equal(r.control.statuses.at(-1), 'Second');
+    r.events.syncVideo({sequence: 1, id: 'sample', time: 12, type: 'none'});
+    assert.equal(r.control.statuses.at(-1), 'Third');
+    r.events.syncVideo({sequence: 1, id: 'sample', time: 2, type: 'none'});
+    assert.equal(r.control.statuses.at(-1), 'First');
+});
+
+test('late monitor joins the latest video even after missing the initial broadcast', async () => {
+    const r = renderer('none', 'left', false, {syncFollower: true, customVideos: [{id: '_second'}]});
+    r.control.holdLoads = true;
+    r.events.syncVideo({sequence: 1, id: 'sample', time: 5, type: 'none'});
+    await flush();
+    r.control.holdLoads = false;
+    r.events.syncVideo({sequence: 2, id: '_second', time: 19, type: 'none'});
+    await flush();
+    r.control.pendingLoads.shift()();
+    await flush();
+    assert.equal(vm.runInContext('displayedVideo', r.context), '_second');
+    assert.equal(r.players[1].currentTime, 19);
+    assert.equal(r.control.selections, 0);
+});
+
+test('information overlays and captions follow localized video text and media time', async () => {
     const result = renderer('none', 'left', false, {displayText: {
         positionList: ['bottomLeft'], bottomLeft: [
             {type: 'information', infoType: 'name'},
@@ -119,7 +295,13 @@ test('information overlays and caption timers use localized video text', async (
     assert.ok(result.control.statuses.includes('Localized title'));
     assert.ok(result.control.statuses.includes('First caption'));
     await result.tick(5000);
-    assert.ok(result.control.statuses.includes('Second caption'));
+    assert.equal(result.control.statuses.at(-1), 'First caption');
+    result.players[1].currentTime = 5;
+    result.players[1].listeners.timeupdate();
+    assert.equal(result.control.statuses.at(-1), 'Second caption');
+    result.players[1].currentTime = 2;
+    result.players[1].listeners.seeked();
+    assert.equal(result.control.statuses.at(-1), 'First caption');
 });
 
 test('renderer reports transition occupancy and releases it only after blanking finishes', async () => {

@@ -726,6 +726,33 @@ test('time-of-day lists include twilight and rebuild without accumulating duplic
     }
 });
 
+test('only the leader relays playback to other windows in the same session', () => {
+    const windows = [];
+    const {EventEmitter} = require('node:events');
+    class Window extends EventEmitter {
+        constructor({webPreferences}) {
+            super();
+            this.args = webPreferences.additionalArguments;
+            this.webContents = {ipc: new EventEmitter(), send: (...args) => this.message = args, isDestroyed: () => false};
+            windows.push(this);
+        }
+        loadFile() {}
+    }
+    const displays = [1, 2].map(id => ({id, size: {}, bounds: {}}));
+    const context = section('function createSSWindow(', 'function createSSPWindow(', {
+        BrowserWindow: Window, path: require('node:path'), __dirname, nq: true, screens: [], screenIds: [],
+        calculateAstronomy() {}, store: {get: key => key === 'sameVideoOnScreens', set() {}},
+        screen: {getAllDisplays: () => displays, getCursorScreenPoint() {}, getDisplayNearestPoint: () => displays[0]}
+    });
+    context.createSSWindow();
+    context.createSSWindow();
+    assert.equal(windows[0].args[0], '--aerial-leader');
+    assert.equal(windows[1].args[0], '--aerial-follower');
+    windows[0].webContents.ipc.emit('syncVideo', {}, {time: 12});
+    assert.deepEqual(windows[1].message, ['syncVideo', {time: 12}]);
+    assert.equal(windows[3].message, undefined);
+});
+
 for (const [primaryOnly, noQuit, taskbarEdge] of [true, false].flatMap(primaryOnly =>
     [true, false].flatMap(noQuit => ['bottom', 'top', 'left', 'right'].map(edge => [primaryOnly, noQuit, edge])))) {
     test(`screensaver covers monitor bounds, primary only: ${primaryOnly}, no quit: ${noQuit}, taskbar: ${taskbarEdge}`, async () => {
