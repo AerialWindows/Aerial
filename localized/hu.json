@@ -1297,5 +1297,242 @@
       "215": "A Matthes Crest felett repülve\naz egyesült államokbeli Yosemite Nemzeti Parkban",
       "396": "Utazás az egyesült államokbeli\nYosemite Nemzeti Parkban található Toulumne Meadows felé"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "Golden Gate a naplementében",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate a naplementében"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "Golden Gate – nappal",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate – nappal"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "Golden Gate – este",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate – este"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "Golden Gate éjszaka",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate éjszaka"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "Peru ősi teraszai",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Pisachoz közeledve\na perui Szent Völgyben",
+      "51": "Utazás ősi mezőgazdasági teraszok felett\na perui Szent Völgyben"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "Peru ősi magtárai",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Az ősi inka magtárakhoz közeledve\na perui Szent Völgyben",
+      "42": "Utazás ősi inka magtárak felett\na perui Szent Völgyben",
+      "122": "Magaslati termőföldek felett\na perui Szent Völgyben",
+      "177": "Az Andok felett\na perui Szent Völgyben"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "Hajnal az Andokban",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Hajnali utazás a hegyek felett\na perui Andokban"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "Andok hegység",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Lebegés a Humantay-tó felé\na perui Andokban",
+      "120": "A Humantay-tóhoz közeledve\na perui Andokban"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "A perui Cahuachija",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Repülés Cahuachi felett\na perui Nazca-sivatagban",
+      "220": "A perui Nazca-sivatag felett"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "Perui termőföld",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Repülés foltos termőföldek felett\na perui Cuscóban"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "Peru hegyi szentély",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Lebegés az Apurímac folyó völgye felett\na perui Cuscóban",
+      "144": "A Waqrapukara mellett haladva\na perui Cuscóban",
+      "221": "Az Apurímac folyó völgye felett\nperui Cuscóban"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "Nazca űrhajós-geoglifa",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "A perui Nazca-sivatag",
+      "81": "Az űrhajós-geoglifához közeledve\na perui Nazca-sivatagban",
+      "129": "Az űrhajós-geoglifa felett haladva\na perui Nazca-sivatagban"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "A perui Nazca-vonalak",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "A Nazca-vonalak felett\na perui Nazca-sivatagban"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "Nazca papagáj-geoglifa",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "A papagáj-geoglifához közeledve\na perui Nazca-sivatagban",
+      "28": "A papagáj-geoglifa felett haladva\na perui Nazca-sivatagban",
+      "200": "Repülés a Nazca-vonalak felett\na perui Nazca-sivatagban"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "A perui Szivárvány-hegy",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Utazás a Vörös-völgyön át\na perui Andokban",
+      "318": "A Vinicuncához közeledve\na perui Andokban",
+      "374": "A Vinicunca felett haladva\na perui Andokban"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "A perui Vörös-völgy",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "A Vinicunca felett haladva\na perui Andokban",
+      "245": "Utazás a Vörös-völgyön át\na perui Andokban"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "Perui folyóvölgy",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Repülés az Apurímac folyó felett\na perui Cuscóban"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "A perui Szent Völgy",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Az ősi inka magtáraknál elhaladva\na perui Szent Völgyben",
+      "96": "Lebegés az Urubamba folyó felett naplementekor\na perui Szent Völgyben"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "Peru sóteraszai",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "A marasi sóbányák felett\na perui Cuscóban"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "A perui Tres Cañones rezervátum",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Utazás az Apurímac folyó felett\na perui Tres Cañones rezervátumban",
+      "186": "A Taqrachullu régészeti lelőhelyhez közeledve\na perui Tres Cañones rezervátumban",
+      "241": "A perui Tres Cañones rezervátumban található Taqrachullu\nrégészeti ásatás felett haladva"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "Tv-műsorok és filmek",
+    "pointsOfInterest": {
+      "0": "A Nelson Road Stadionhoz közeledve\nTed Lasso az Apple TV-n",
+      "220": "A Nelson Road Stadion felett\nTed Lasso az Apple TV-n",
+      "307": "A Nelson Road Stadiontól északra\nTed Lasso az Apple TV-n"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Alapítvány",
+    "group": "Tv-műsorok és filmek",
+    "pointsOfInterest": {
+      "0": "Falvak a Synnax bolygón\nAlapítvány az Apple TV‑n"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Prehistoric Planet: Ice Age",
+    "group": "Tv-műsorok és filmek",
+    "pointsOfInterest": {
+      "0": "Mamutvándorlás\nPrehistoric Planet: Ice Age az Apple TV-n"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "Golden Gate Világos (fekvő)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Világos (fekvő)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "Golden Gate Világos (álló)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Világos (álló)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "Golden Gate Sötét (fekvő)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Sötét (fekvő)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "Golden Gate Sötét (álló)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Sötét (álló)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "Mac – lila",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac – lila"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "Mac – kék",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac – kék"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "Mac – rózsaszín",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac – rózsaszín"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "Mac – sárga",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac – sárga"
+    }
   }
 }

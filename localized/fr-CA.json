@@ -1297,5 +1297,242 @@
       "215": "Vol au-dessus de la crête Matthes dans le\nparc national de Yosemite, aux États-Unis",
       "396": "Cap sur Tuolumne Meadows dans le\nparc national de Yosemite, aux États-Unis"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "Golden Gate au coucher du soleil",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate au coucher du soleil"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "Golden Gate le jour",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate le jour"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "Golden Gate le soir",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate le soir"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "Golden Gate la nuit",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate la nuit"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "Les anciennes terrasses du Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "À l’approche de Pisac\ndans la vallée sacrée, au Pérou",
+      "51": "Survol d’anciennes terrasses agricoles\ndans la vallée sacrée, au Pérou"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "Les anciens greniers du Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "À l’approche d’anciens greniers incas\ndans la vallée sacrée, au Pérou",
+      "42": "Survol d’anciens greniers incas\ndans la vallée sacrée, au Pérou",
+      "122": "Au-dessus de terres agricoles en altitude\ndans la vallée sacrée, au Pérou",
+      "177": "Au-dessus des Andes\ndans la vallée sacrée, au Pérou"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "L’aube dans les Andes",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Survol des montagnes à l’aube\ndans les Andes, au Pérou"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "La cordillère des Andes",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "En direction du mont Humantay\ndans les Andes, au Pérou",
+      "120": "À l’approche du lac Humantay\ndans les Andes, au Pérou"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "Cahuachi, au Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Survol de Cahuachi\ndans le désert de Nazca, au Pérou",
+      "220": "Au-dessus du désert de Nazca, au Pérou"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "Les terres agricoles du Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Survol de terres agricoles en mosaïque\nà Cusco, au Pérou"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "Un sanctuaire de montagne au Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Survol de la vallée de la rivière Apurímac\nà Cusco, au Pérou",
+      "144": "Passage près de Waqrapukara\nà Cusco, au Pérou",
+      "221": "Au-dessus de la vallée de la rivière Apurímac\nà Cusco, au Pérou"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "Le géoglyphe de l’astronaute de Nazca",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Le désert de Nazca, au Pérou",
+      "81": "À l’approche du géoglyphe de l’astronaute\ndans le désert de Nazca, au Pérou",
+      "129": "Passage près du géoglyphe de l’astronaute\ndans le désert de Nazca, au Pérou"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "Les lignes de Nazca, au Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Au-dessus des lignes de Nazca\ndans le désert de Nazca, au Pérou"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "Le géoglyphe du perroquet de Nazca",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "À l’approche du géoglyphe du perroquet\ndans le désert de Nazca, au Pérou",
+      "28": "Passage près du géoglyphe du perroquet\ndans le désert de Nazca, au Pérou",
+      "200": "Survol des lignes de Nazca\ndans le désert de Nazca, au Pérou"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "La montagne arc-en-ciel du Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Traversée de la vallée Rouge\ndans les Andes, au Pérou",
+      "318": "À l’approche de Vinicunca\ndans les Andes, au Pérou",
+      "374": "Survol de Vinicunca\ndans les Andes, au Pérou"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "La vallée Rouge du Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Survol de Vinicunca\ndans les Andes, au Pérou",
+      "245": "Traversée de la vallée Rouge\ndans les Andes, au Pérou"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "Une vallée fluviale au Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Survol de la rivière Apurímac\nà Cusco, au Pérou"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "La vallée sacrée du Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Passage près d’anciens greniers incas\ndans la vallée sacrée, au Pérou",
+      "96": "Survol de la rivière Urubamba au coucher du soleil\ndans la vallée sacrée, au Pérou"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "Les terrasses salines du Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Au-dessus des salines de Maras\nà Cusco, au Pérou"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "La réserve Tres Cañones, au Pérou",
+    "group": "Pérou",
+    "pointsOfInterest": {
+      "0": "Survol de la rivière Apurímac\ndans la réserve Tres Cañones, au Pérou",
+      "186": "À l’approche du site archéologique de Taqrachullu\ndans la réserve Tres Cañones, au Pérou",
+      "241": "Survol du site archéologique de Taqrachullu\ndans la réserve Tres Cañones, au Pérou"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "Émissions et films",
+    "pointsOfInterest": {
+      "0": "À l’approche du stade Nelson Road\nTed Lasso sur Apple TV",
+      "220": "Au-dessus du stade Nelson Road\nTed Lasso sur Apple TV",
+      "307": "Au nord du stade Nelson Road\nTed Lasso sur Apple TV"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Fondation",
+    "group": "Émissions et films",
+    "pointsOfInterest": {
+      "0": "Villages sur la planète Synnax\nFondation sur Apple TV"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Planète préhistorique : l’ère glaciaire",
+    "group": "Émissions et films",
+    "pointsOfInterest": {
+      "0": "Une migration de mammouths\nPlanète préhistorique : l’ère glaciaire sur Apple TV"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "Golden Gate Claire (paysage)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Claire (paysage)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "Golden Gate Claire (portrait)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Claire (portrait)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "Golden Gate Sombre (paysage)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Sombre (paysage)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "Golden Gate Sombre (portrait)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Sombre (portrait)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "Mac violet",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac violet"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "Mac bleu",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac bleu"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "Mac rose",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac rose"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "Mac jaune",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac jaune"
+    }
   }
 }

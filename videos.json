@@ -1178,6 +1178,182 @@
     "timeOfDay": "day"
   },
   {
+    "id": "22557860-15C9-4FAB-BD3E-766D8B5510B2",
+    "accessibilityLabel": "Peru",
+    "name": "Peru’s Ancient Terraces",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Agriculture_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Agriculture_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "1959E875-A57A-4249-BDD1-A05A9E86754A",
+    "accessibilityLabel": "Peru",
+    "name": "Peru’s Ancient Granaries",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AncientGranaries_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AncientGranaries_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "AA3E5180-9092-428C-813E-BDCB1DA5A1BF",
+    "accessibilityLabel": "Peru",
+    "name": "Andes Dawn",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AndesDawn_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AndesDawn_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "twilight"
+  },
+  {
+    "id": "6AA5FB67-C3EB-4791-AADF-E7BCEED35377",
+    "accessibilityLabel": "Peru",
+    "name": "Andes Mountains",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AndesMountains_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AndesMountains_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD",
+    "accessibilityLabel": "Peru",
+    "name": "Peru’s Cahuachi",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Cahuachi_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Cahuachi_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C",
+    "accessibilityLabel": "Peru",
+    "name": "Peru Farmland",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Farmland_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Farmland_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF",
+    "accessibilityLabel": "Peru",
+    "name": "Peru Mountain Sanctuary",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_MountainSanctuary_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_MountainSanctuary_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F",
+    "accessibilityLabel": "Peru",
+    "name": "Nazca Astronaut Geoglyph",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaAstronautGeoglyph_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaAstronautGeoglyph_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "1752F319-A6EA-442C-A5E7-38BF5ABFD737",
+    "accessibilityLabel": "Peru",
+    "name": "Peru’s Nazca Lines",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaLines_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaLines_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "1ACA183D-B66E-4907-BDF7-04437B228643",
+    "accessibilityLabel": "Peru",
+    "name": "Nazca Parrot Geoglyph",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaParrotGeoglyph_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaParrotGeoglyph_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B",
+    "accessibilityLabel": "Peru",
+    "name": "Peru’s Rainbow Mountain",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RainbowMountain_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RainbowMountain_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "0C979A11-1C9E-46B2-AE03-EBAE3509FE47",
+    "accessibilityLabel": "Peru",
+    "name": "Peru’s Red Valley",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RedValley_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RedValley_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "101FB6B4-D021-4634-BAA3-FD975184C687",
+    "accessibilityLabel": "Peru",
+    "name": "Peru River Valley",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RiverValley_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RiverValley_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "C22ECD94-01A1-4F46-A32E-5663C3761746",
+    "accessibilityLabel": "Peru",
+    "name": "Peru’s Sacred Valley",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_SacredValley_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_SacredValley_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "twilight"
+  },
+  {
+    "id": "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6",
+    "accessibilityLabel": "Peru",
+    "name": "Peru’s Salt Terraces",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_SaltTerraces_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_SaltTerraces_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "518512CF-F850-4C41-8058-EDDFCF972821",
+    "accessibilityLabel": "Peru",
+    "name": "Peru’s Tres Cañones Reserve",
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_TresCanonesReserve_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_TresCanonesReserve_SDR_UHD_3840x2160_HEVC.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
     "id": "cb5b5035-6701-619f-9065-3d7d0e5fbef4-121",
     "accessibilityLabel": "Redwoods",
     "name": "Oregon Coastline",
@@ -1307,6 +1483,46 @@
       "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/comp_1223LV_FLARE_v21_SDR_PS_FINAL_20180709_sdr_4k_qp15_240p_t2160_tsa.mov"
     },
     "timeOfDay": "twilight"
+  },
+  {
+    "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+    "accessibilityLabel": "San Francisco",
+    "name": "Golden Gate Sunset",
+    "type": "cityscape",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_A_SUNSET_MarshallsBeach_c28_v7_24comp_HFR_16Mbps.mov"
+    },
+    "timeOfDay": "twilight"
+  },
+  {
+    "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+    "accessibilityLabel": "San Francisco",
+    "name": "Golden Gate Day",
+    "type": "cityscape",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_A_DAY_Bluffs_C35_V25_24comp_HFR_16Mbps.mov"
+    },
+    "timeOfDay": "day"
+  },
+  {
+    "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+    "accessibilityLabel": "San Francisco",
+    "name": "Golden Gate Evening",
+    "type": "cityscape",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_A_EVENING_TorpedoWharf_C35_v22_24comp_HFR_16Mbps.mov"
+    },
+    "timeOfDay": "twilight"
+  },
+  {
+    "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+    "accessibilityLabel": "San Francisco",
+    "name": "Golden Gate Night",
+    "type": "cityscape",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_A_NIGHT_BatterySpencer_c9_v8_Final01_24comp_HFR_12Mbps.mov"
+    },
+    "timeOfDay": "night"
   },
   {
     "id": "0C747C29-4BF8-43F6-A5CC-2E012E555341",
@@ -1860,5 +2076,107 @@
       "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials126/v4/ec/eb/c8/ecebc8d2-5486-c2b2-52ae-6f0ab2d6b65f/Y011_C008_FIN_UHD_SDR_240fps_f3150c20-ef0d-4a53-9535-ce4a3e65ed79q22_sRGB_tsa.mov"
     },
     "timeOfDay": "day"
+  },
+  {
+    "id": "F50639F6-A6E2-429F-A304-8192AB7B8199",
+    "accessibilityLabel": "AppleTV Shows",
+    "name": "Ted Lasso",
+    "type": "appletv",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/TedLasso_NelsonRoad_Stadium_v090_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/TedLasso_NelsonRoad_Stadium_v090_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "20BF1226-C110-4F7A-A493-CE2DCF2B8F18",
+    "accessibilityLabel": "AppleTV Shows",
+    "name": "Foundation",
+    "type": "appletv",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/Foundation_Synnax_v02_SDR_HD_1920x1080_HEVC_v2.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/Foundation_Synnax_v02_SDR_UHD_3840x2160_HEVC_v2.mov"
+    }
+  },
+  {
+    "id": "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8",
+    "accessibilityLabel": "AppleTV Shows",
+    "name": "Prehistoric Planet: Ice Age",
+    "type": "appletv",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/PHPIceAge_Mammoths_v01_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/PHPIceAge_Mammoths_v01_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+    "accessibilityLabel": "MacOS screens",
+    "name": "Golden Gate Light (Landscape)",
+    "type": "macos",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_LM_H_v063_240fps-TSA.mov"
+    }
+  },
+  {
+    "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+    "accessibilityLabel": "MacOS screens",
+    "name": "Golden Gate Light (Portrait)",
+    "type": "macos",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_LM_V_v016_40fps-TSA.mov"
+    }
+  },
+  {
+    "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+    "accessibilityLabel": "MacOS screens",
+    "name": "Golden Gate Dark (Landscape)",
+    "type": "macos",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_DM_H_v062_240fps-TSA.mov"
+    }
+  },
+  {
+    "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+    "accessibilityLabel": "MacOS screens",
+    "name": "Golden Gate Dark (Portrait)",
+    "type": "macos",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/GG_DM_V_v016_240fps-TSA.mov"
+    }
+  },
+  {
+    "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+    "accessibilityLabel": "MacOS screens",
+    "name": "Mac Purple",
+    "type": "macos",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/Silver_Comp_2x_Crop_v0041_4xFRC_sdr_4k_rate10000_240p_t3524_grover74_tsa.mov"
+    }
+  },
+  {
+    "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+    "accessibilityLabel": "MacOS screens",
+    "name": "Mac Blue",
+    "type": "macos",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/Blue_Comp_2x_Crop_v0041_4xFRC_sdr_4k_rate10000_240p_t3524_grover74_tsa.mov"
+    }
+  },
+  {
+    "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+    "accessibilityLabel": "MacOS screens",
+    "name": "Mac Pink",
+    "type": "macos",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/Pink_Comp_2x_Crop_v0041_4xFRC_sdr_4k_rate10000_240p_t3524_grover74_tsa.mov"
+    }
+  },
+  {
+    "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+    "accessibilityLabel": "MacOS screens",
+    "name": "Mac Yellow",
+    "type": "macos",
+    "src": {
+      "H2654k240": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/cb/5b/50/cb5b5035-6701-619f-9065-3d7d0e5fbef4/Yellow_Comp_2x_Crop_v0041_4xFRC_sdr_4k_rate10000_240p_t3524_grover74_tsa.mov"
+    }
   }
 ]

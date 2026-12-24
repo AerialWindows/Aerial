@@ -1297,5 +1297,242 @@
       "215": "飞越美国优胜美地国家公园的马特斯峰",
       "396": "俯瞰美国优胜美地国家公园的图奥勒米牧场"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "金门海峡日落",
+    "group": "旧金山",
+    "pointsOfInterest": {
+      "0": "金门海峡日落"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "金门海峡白天",
+    "group": "旧金山",
+    "pointsOfInterest": {
+      "0": "金门海峡白天"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "金门海峡黄昏",
+    "group": "旧金山",
+    "pointsOfInterest": {
+      "0": "金门海峡黄昏"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "金门海峡夜晚",
+    "group": "旧金山",
+    "pointsOfInterest": {
+      "0": "金门海峡夜晚"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "秘鲁古梯田",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "俯瞰秘鲁圣谷的皮萨克",
+      "51": "途经秘鲁圣谷的古老农业梯田"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "秘鲁古粮仓",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "俯瞰秘鲁圣谷的古印加粮仓",
+      "42": "途经秘鲁圣谷的古印加粮仓",
+      "122": "俯瞰秘鲁圣谷的高海拔农田",
+      "177": "俯瞰秘鲁圣谷的安第斯山脉"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "安第斯山脉黎明",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "途经黎明时分的秘鲁安第斯山脉"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "安第斯山脉",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "飘向秘鲁安第斯山脉的胡曼泰湖",
+      "120": "俯瞰秘鲁安第斯山脉的胡曼泰湖"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "秘鲁卡瓦奇",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "飞越秘鲁纳斯卡沙漠的卡瓦奇",
+      "220": "俯瞰秘鲁纳斯卡沙漠"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "秘鲁农田",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "飞越秘鲁库斯科的拼布农田"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "秘鲁高山保护区",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "漂浮在秘鲁库斯科的阿普里马克河谷上空",
+      "144": "穿越秘鲁库斯科的瓦克拉普卡拉",
+      "221": "俯瞰秘鲁库斯科的阿普里马克河谷"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "纳斯卡宇航员地画",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "秘鲁纳斯卡沙漠",
+      "81": "俯瞰秘鲁纳斯卡沙漠的宇航员地画",
+      "129": "途经秘鲁纳斯卡沙漠的宇航员地画"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "秘鲁纳斯卡线条",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "俯瞰秘鲁纳斯卡沙漠的纳斯卡线条"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "纳斯卡鹦鹉地画",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "俯瞰秘鲁纳斯卡沙漠的鹦鹉地画",
+      "28": "途经秘鲁纳斯卡沙漠的鹦鹉地画",
+      "200": "飞越秘鲁纳斯卡沙漠的纳斯卡线条"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "秘鲁彩虹山",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "穿越秘鲁安第斯山脉的红谷",
+      "318": "俯瞰秘鲁安第斯山脉的彩虹山",
+      "374": "途经秘鲁安第斯山脉的彩虹山"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "秘鲁红谷",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "途经秘鲁安第斯山脉的彩虹山",
+      "245": "穿越秘鲁安第斯山脉的红谷"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "秘鲁河谷",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "飞越秘鲁库斯科的阿普里马克河"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "秘鲁圣谷",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "穿越秘鲁圣谷的古印加粮仓",
+      "96": "日落时分漂浮在秘鲁圣谷的乌鲁班巴河上空"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "秘鲁盐田",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "俯瞰秘鲁库斯科的马拉斯盐田"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "秘鲁Tres Cañones保护区",
+    "group": "秘鲁",
+    "pointsOfInterest": {
+      "0": "途经秘鲁Tres Cañones保护区的阿普里马克河",
+      "186": "俯瞰秘鲁Tres Cañones保护区的Taqrachullu考古遗址",
+      "241": "途经秘鲁Tres Cañones保护区的Taqrachullu考古遗址"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "电视与电影",
+    "pointsOfInterest": {
+      "0": "飞往Nelson Road体育场\n《Ted Lasso》 - Apple TV",
+      "220": "俯瞰Nelson Road体育场\n《Ted Lasso》 - Apple TV",
+      "307": "Nelson Road体育场北部\n《Ted Lasso》 - Apple TV"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Foundation",
+    "group": "电视与电影",
+    "pointsOfInterest": {
+      "0": "辛纳克斯星球上的村庄\n《Foundation》 - Apple TV"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Prehistoric Planet: Ice Age",
+    "group": "电视与电影",
+    "pointsOfInterest": {
+      "0": "猛犸象大迁徙\n《Prehistoric Planet: Ice Age》 - Apple TV"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "金门海峡 浅色 (横向)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "金门海峡 浅色 (横向)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "金门海峡 浅色 (纵向)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "金门海峡 浅色 (纵向)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "金门海峡 深色 (横向)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "金门海峡 深色 (横向)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "金门海峡 深色 (纵向)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "金门海峡 深色 (纵向)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "紫色Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "紫色Mac"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "蓝色Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "蓝色Mac"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "粉色Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "粉色Mac"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "黄色Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "黄色Mac"
+    }
   }
 }

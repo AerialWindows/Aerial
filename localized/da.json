@@ -1297,5 +1297,242 @@
       "215": "Flyver over Matthes Crest i\nYosemite National Park i USA",
       "396": "På vej mod Tuolumne Meadows i\nYosemite National Park i USA"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "Golden Gate ved solnedgang",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate ved solnedgang"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "Golden Gate om dagen",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate om dagen"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "Golden Gate om aftenen",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate om aftenen"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "Golden Gate om natten",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate om natten"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "Perus gamle terrasser",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På vej mod Pisac\ni Den Hellige Dal, Peru",
+      "51": "På rejse over gamle landbrugsterrasser\ni Den Hellige Dal i Peru"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "Perus gamle kornlagre",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På vej mod gamle inkakornlagre\ni Den Hellige Dal i Peru",
+      "42": "På vej hen over gamle inkakornlagre\ni Den Hellige Dal i Peru",
+      "122": "Over landbrug i stor højde\ni Den Hellige Dal i Peru",
+      "177": "Over Andesbjergene\ni Den Hellige Dal i Peru"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "Daggry i Andesbjergene",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På rejse over bjergene ved daggry\ni Andesbjergene, Peru"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "Andesbjergene",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På vej mod Humantay\ni Andesbjergene, Peru",
+      "120": "På vej mod Humantay-søen\ni Andesbjergene, Peru"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "Cahuachi i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På vej over Cahuachi\ni Nazca-ørkenen, Peru",
+      "220": "Over Nazca-ørkenen, Peru"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "Landbrugsjord i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På vej over kludetæppemarker\ni Cusco, Peru"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "Bjergreservat i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På vej hen over Apurímac-floddalen\ni Cusco, Peru",
+      "144": "På vej forbi Waqrapukara\ni Cusco, Peru",
+      "221": "Over Apurímac-floddalen\ni Cusco, Peru"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "Astronaut-geoglyffen i Nazca",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Nazca-ørkenen, Peru",
+      "81": "På vej mod astronaut-geoglyffen\ni Nazca-ørkenen, Peru",
+      "129": "På vej forbi astronaut-geoglyffen\ni Nazca-ørkenen, Peru"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "Nazca-linjerne i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Over Nazca-linjerne\ni Nazca-ørkenen, Peru"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "Papegøje-geoglyffen i Nazca",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På vej mod papegøje-geoglyffen\ni Nazca-ørkenen, Peru",
+      "28": "På vej forbi papegøje-geoglyffen\ni Nazca-ørkenen, Peru",
+      "200": "På vej hen over Nazca-linjerne\ni Nazca-ørkenen, Peru"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "Regnbuebjerget i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På rejse gennem Den Røde dal\ni Andesbjergene, Peru",
+      "318": "På vej mod Vinicunca\ni Andesbjergene, Peru",
+      "374": "På vej over Vinicunca\ni Andesbjergene, Peru"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "Den Røde Dal i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På vej over Vinicunca\ni Andesbjergene, Peru",
+      "245": "På rejse gennem Den Røde dal\ni Andesbjergene, Peru"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "Floddal i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På vej over Apurímac-floden\ni Cusco, Peru"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "Den Hellige Dal i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På vej forbi gamle inkakornlagre\ni Den Hellige Dal, Peru",
+      "96": "På vej hen over Urubamba-floden ved solnedgang\ni Den Hellige Dal, Peru"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "Saltterrasser i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Over saltminerne i Maras\ni Cusco, Peru"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "Tres Cañones-reservatet i Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "På rejse over Apurímac-floden\ni Tres Cañones-reservatet, Peru",
+      "186": "På vej mod det arkæologiske område Taqrachullu\ni Tres Cañones-reservatet, Peru",
+      "241": "På vej over det arkæologiske område Taqrachullu\ni Tres Cañones-reservatet, Peru"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "Tv og film",
+    "pointsOfInterest": {
+      "0": "På vej mod Nelson Road Stadium\nTed Lasso på Apple TV",
+      "220": "Over Nelson Road Stadium\nTed Lasso på Apple TV",
+      "307": "Nord for Nelson Road Stadium\nTed Lasso på Apple TV"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Foundation",
+    "group": "Tv og film",
+    "pointsOfInterest": {
+      "0": "Landsbyer på planeten Synnax\nFoundation på Apple TV"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Prehistoric Planet: Ice Age",
+    "group": "Tv og film",
+    "pointsOfInterest": {
+      "0": "En mammutvandring\nPrehistoric Planet: Ice Age på Apple TV"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "Golden Gate Lys (liggende)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Lys (liggende)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "Golden Gate Lys (stående)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Lys (stående)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "Golden Gate Mørk (liggende)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Mørk (liggende)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "Golden Gate Mørk (stående)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Mørk (stående)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "Mac-lilla",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac-lilla"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "Mac-blå",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac-blå"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "Mac-lyserød",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac-lyserød"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "Mac-gul",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mac-gul"
+    }
   }
 }

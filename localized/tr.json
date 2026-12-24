@@ -1297,5 +1297,242 @@
       "215": "Amerika Birleşik Devletleri’nde Yosemite\nUlusal Parkı’ndaki Matthes Crest üzerinde uçuluyor",
       "396": "Amerika Birleşik Devletleri’nde Yosemite\nUlusal Parkı’ndaki Tuolumne Çayırları’na doğru gidiliyor"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "Golden Gate Gün Batımı",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate Gün Batımı"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "Golden Gate Gündüz",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate Gündüz"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "Golden Gate Akşam",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate Akşam"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "Golden Gate Gece",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Golden Gate Gece"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "Peru’nun Antik Terasları",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Kutsal Vadi, Peru’da\nPisac’a yaklaşılıyor",
+      "51": "Kutsal Vadi, Peru’da antik tarım\nterasları üzerinde seyahat ediliyor"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "Peru’nun Antik Tahıl Ambarları",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Kutsal Vadi, Peru’da antik İnka\ntahıl ambarlarına yaklaşılıyor",
+      "42": "Kutsal Vadi, Peru’da antik İnka tahıl\nambarlarının üzerinde seyahat ediliyor",
+      "122": "Kutsal Vadi, Peru’da yüksek\nrakımlı tarım arazisi üzerinde",
+      "177": "Kutsal Vadi, Peru’da\nAnd Dağları’nın üzerinde"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "And Dağları’nda Şafak",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Peru’daki And Dağları’nda şafak vakti\ndağların üzerinde seyahat ediliyor"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "And Dağları",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Peru’daki And Dağları’nda\nHumantay’a doğru ilerleniyor",
+      "120": "Peru’daki And Dağları’nda\nHumantay Gölü’ne yaklaşılıyor"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "Peru, Cahuachi",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Peru’daki Nazca Çölü’nde\nCahuachi üzerinde uçuluyor",
+      "220": "Peru’daki Nazca Çölü üzerinde"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "Peru Tarım Arazileri",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Cusco, Peru’da kırkyama görünümündeki\ntarım arazilerinin üzerinde uçuluyor"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "Peru Dağ Koruma Alanı",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Cusco, Peru’da Apurímac Nehri Vadisi\nüzerinde ilerleniyor",
+      "144": "Cusco, Peru’da\nWaqrapukara’dan geçiliyor",
+      "221": "Cusco, Peru’da Apurímac Nehri\nVadisi üzerinde"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "Nazca Astronot Jeoglifi",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Nazca Çölü, Peru",
+      "81": "Peru’daki Nazca Çölü’nde\nastronot jeoglifine yaklaşılıyor",
+      "129": "Peru’daki Nazca Çölü’nde\nastronot jeoglifinden geçiliyor"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "Peru’daki Nazca Çizgileri",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Peru’daki Nazca Çölü’nde\nNazca Çizgileri’nin üzerinde"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "Nazca Papağan Jeoglifi",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Peru’daki Nazca Çölü’nde\npapağan jeoglifine yaklaşılıyor",
+      "28": "Peru’daki Nazca Çölü’nde\npapağan jeoglifinden geçiliyor",
+      "200": "Peru’daki Nazca Çölü’nde\nNazca Çizgileri’nin üzerinde uçuluyor"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "Peru’daki Gökkuşağı Dağı",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Peru’daki And Dağları’nda\nKızıl Vadi boyunca ilerleniyor",
+      "318": "Peru’daki And Dağları’nda\nVinicunca’ya yaklaşılıyor",
+      "374": "Peru’daki And Dağları’nda\nVinicunca’nın üzerinden geçiliyor"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "Peru’daki Kızıl Vadi",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Peru’daki And Dağları’nda\nVinicunca’nın üzerinden geçiliyor",
+      "245": "Peru’daki And Dağları’nda\nKızıl Vadi boyunca ilerleniyor"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "Peru Nehri Vadisi",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Cusco, Peru’da Apurímac Nehri\nüzerinde uçuluyor"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "Peru’daki Kutsal Vadi",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Kutsal Vadi, Peru’da antik İnka\ntahıl ambarlarından geçiliyor",
+      "96": "Kutsal Vadi, Peru’da gün batımında Urubamba\nNehri üzerinde ilerleniyor"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "Peru’nun Tuz Terasları",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Cusco, Peru’da Salt\nMines of Maras üzerinde"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "Peru’daki Tres Cañones Koruma Alanı",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Tres Cañones Koruma Alanı, Peru’daki\nApurímac Nehri üzerinde seyahat ediliyor",
+      "186": "Tres Cañones Koruma Alanı, Peru’daki\nTaqrachullu arkeolojik alanına yaklaşılıyor",
+      "241": "Tres Cañones Koruma Alanı, Peru’daki\nTaqrachullu arkeolojik alanının üzerinden geçiliyor"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "TV ve Filmler",
+    "pointsOfInterest": {
+      "0": "Nelson Road Stadyumu’na yaklaşılıyor\nTed Lasso, Apple TV",
+      "220": "Nelson Road Stadyumu’nun üzerinde\nTed Lasso, Apple TV",
+      "307": "Nelson Road Stadyumu’nun kuzeyi\nTed Lasso, Apple TV"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Vakıf",
+    "group": "TV ve Filmler",
+    "pointsOfInterest": {
+      "0": "Synnax gezegenindeki köyler\nVakıf, Apple TV"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Prehistoric Planet: Ice Age",
+    "group": "TV ve Filmler",
+    "pointsOfInterest": {
+      "0": "Mamutların göçü\nPrehistoric Planet: Ice Age, Apple TV"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "Golden Gate Açık (yatay)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Açık (yatay)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "Golden Gate Açık (dikey)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Açık (dikey)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "Golden Gate Koyu (yatay)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Koyu (yatay)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "Golden Gate Koyu (dikey)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Golden Gate Koyu (dikey)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "Mor Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mor Mac"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "Mavi Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Mavi Mac"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "Pembe Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Pembe Mac"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "Sarı Mac",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Sarı Mac"
+    }
   }
 }

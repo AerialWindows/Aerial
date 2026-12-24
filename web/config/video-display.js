@@ -24,7 +24,10 @@ export function initVideoDisplay(root) {
     function general() {
         const current = () => api.store.get('allowedVideos') || [];
         const playable = () => api.videos.filter(video => api.videoSources(video).length).map(video => video.id);
-        const categories = element('select', {'aria-label': 'Video category'}, ...['cityscape', 'landscape', 'space', 'underwater'].map(value => element('option', {value}, value[0].toUpperCase() + value.slice(1))));
+        const categories = element('select', {'aria-label': 'Video category'}, ...[
+            ['cityscape', 'Cityscape'], ['landscape', 'Landscape'], ['space', 'Space'], ['underwater', 'Underwater'],
+            ['appletv', 'AppleTV Shows'], ['macos', 'MacOS screens']
+        ].map(([value, label]) => element('option', {value}, label)));
         const matching = () => api.videos.filter(video => video.type === categories.value && api.videoSources(video).length).map(video => video.id);
         const selection = section('Video selection', element('div', {className: 'card padded'},
             element('p', {}, 'Choose the videos Aerial plays. Your selection is shared across screens.'),

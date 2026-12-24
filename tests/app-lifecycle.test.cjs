@@ -383,6 +383,23 @@ for (const flag of ['/c', '/C:123', '/p', '/s', '/S', '/T', '/t', '/j', undefine
     });
 }
 
+test('video defaults exclude Apple TV and macOS while preserving saved selections', () => {
+    const videos = require('../videos.json');
+    const selected = videos.filter(video => ['appletv', 'macos'].includes(video.type)).map(video => video.id);
+    const expected = videos.filter(video => !selected.includes(video.id)).map(video => video.id);
+    let saved = {};
+    const context = section('function setUpConfigFile()', '//setUpConfigFile();', {
+        store: {get store() { return structuredClone(saved); }, set: value => { saved = value; }},
+        videos, astronomy: {}, cachePath: 'cache', app: {getVersion: () => 'test'}, updateVideoCache() {}
+    });
+    assert.ok(selected.length > 0);
+    context.setUpConfigFile();
+    assert.deepEqual(Array.from(saved.allowedVideos), expected);
+    saved.allowedVideos = selected;
+    context.setUpConfigFile();
+    assert.deepEqual(Array.from(saved.allowedVideos), selected);
+});
+
 test('settings migration preserves explicit choices, fills defaults and upgrades legacy transitions', () => {
     const original = {startAfter: 0, useTray: false, allowedVideos: [], videoTransitionLength: 1000,
         prepareCompatibleVideos: false, wakeOnMouseClick: false, customVideos: [{id: '_local', path: 'local.mov'}]};

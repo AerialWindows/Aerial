@@ -39,9 +39,17 @@
     {
       "file": "resources-atv-23J-2.tar",
       "assets": 139
+    },
+    {
+      "file": "resources-27-0-1.tar",
+      "assets": 164
+    },
+    {
+      "file": "cinematic.tar",
+      "assets": 158
     }
   ],
-  "videos": 152,
+  "videos": 183,
   "locales": [
     "ar",
     "ca",
@@ -3080,6 +3088,4650 @@
       "id": "cb5b5035-6701-619f-9065-3d7d0e5fbef4-150",
       "group": "Tahoe",
       "name": "Night",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4207734D-74FE-4F92-B5E1-6EC8DEE24A15",
+      "group": "San Francisco",
+      "name": "Golden Gate Sunset",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "6511D2B5-E185-4886-9505-B4004E920D27",
+      "group": "San Francisco",
+      "name": "Golden Gate Day",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "3FD9FD5C-6DC5-4362-9932-4087C942F1C5",
+      "group": "San Francisco",
+      "name": "Golden Gate Evening",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "86E89C23-C39B-44C8-A985-E56EEA6456FE",
+      "group": "San Francisco",
+      "name": "Golden Gate Night",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Landscape)",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "11AB4259-C435-4F92-A108-D6B9CC6D2295",
+      "group": "MacOS screens",
+      "name": "Golden Gate Light (Portrait)",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C6AECFD2-A365-4504-9E2C-F86343F9421F",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Landscape)",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "731140AB-82EF-47B5-B62C-285BA7E112FD",
+      "group": "MacOS screens",
+      "name": "Golden Gate Dark (Portrait)",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "D8C8FC8B-9D11-4803-944F-DF284B35FE58",
+      "group": "MacOS screens",
+      "name": "Mac Purple",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "94383DC9-59D3-43EC-9E8E-A783DA633E06",
+      "group": "MacOS screens",
+      "name": "Mac Blue",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "C42AADA1-9110-472A-BF86-B1EF306DA846",
+      "group": "MacOS screens",
+      "name": "Mac Pink",
+      "locale": "zh-TW",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "ar",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "ca",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "cs",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "da",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "de",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "el",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "en",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "en-AU",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "en-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "en-GB",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "en-IN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "en-PH",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "es",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "es-419",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "fi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "fr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "fr-CA",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "he",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "hi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "hr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "hu",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "id",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "it",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "ja",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "ko",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "ms",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "nl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "no",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "pl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "pt-BR",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "pt-PT",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "ro",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "ru",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "sk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "sl",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "sv",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "th",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "tr",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "uk",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "vi",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "zh-CN",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
+      "locale": "zh-HK",
+      "fields": [
+        "pointsOfInterest.0"
+      ]
+    },
+    {
+      "id": "DD7690D7-1B94-4FAA-910C-993C182B6874",
+      "group": "MacOS screens",
+      "name": "Mac Yellow",
       "locale": "zh-TW",
       "fields": [
         "pointsOfInterest.0"

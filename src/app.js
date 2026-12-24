@@ -586,11 +586,7 @@ function setUpConfigFile() {
     };
     //update video info
     if (!settings.get('allowedVideos')) {
-        let allowedVideos = [];
-        for (let i = 0; i < videos.length; i++) {
-            allowedVideos.push(videos[i].id);
-        }
-        settings.set('allowedVideos', allowedVideos);
+        settings.set('allowedVideos', videos.filter(video => video.type !== 'appletv' && video.type !== 'macos').map(video => video.id));
     }
     settings.set('downloadedVideos', settings.get('downloadedVideos') ?? []);
     settings.set('alwaysDownloadVideos', settings.get('alwaysDownloadVideos') ?? []);

@@ -1297,5 +1297,242 @@
       "215": "Bay phía trên Ngọn Matthes tại\nCông viên quốc gia Yosemite, Mỹ",
       "396": "Di chuyển về phía Đồng cỏ Tuolumne tại\nCông viên quốc gia Yosemite, Mỹ"
     }
+  },
+  "4207734D-74FE-4F92-B5E1-6EC8DEE24A15": {
+    "name": "Cầu Cổng Vàng lúc hoàng hôn",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Cầu Cổng Vàng lúc hoàng hôn"
+    }
+  },
+  "6511D2B5-E185-4886-9505-B4004E920D27": {
+    "name": "Cầu Cổng Vàng ban ngày",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Cầu Cổng Vàng ban ngày"
+    }
+  },
+  "3FD9FD5C-6DC5-4362-9932-4087C942F1C5": {
+    "name": "Cầu Cổng Vàng buổi tối",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Cầu Cổng Vàng buổi tối"
+    }
+  },
+  "86E89C23-C39B-44C8-A985-E56EEA6456FE": {
+    "name": "Cầu Cổng Vàng về đêm",
+    "group": "San Francisco",
+    "pointsOfInterest": {
+      "0": "Cầu Cổng Vàng về đêm"
+    }
+  },
+  "22557860-15C9-4FAB-BD3E-766D8B5510B2": {
+    "name": "Ruộng bậc thang cổ đại của Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Trên đường tới Pisac\ntrong Thung lũng thiêng liêng, Peru",
+      "51": "Di chuyển qua ruộng bậc thang cổ đại\ntrong Thung lũng thiêng liêng, Peru"
+    }
+  },
+  "1959E875-A57A-4249-BDD1-A05A9E86754A": {
+    "name": "Kho lương thực cổ đại của Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Trên đường tới kho lương thực Inca cổ đại\ntrong Thung lũng thiêng liêng, Peru",
+      "42": "Di chuyển qua kho lương thực Inca cổ đại\ntrong Thung lũng thiêng liêng, Peru",
+      "122": "Bên trên vùng đất canh tác trên cao\ntrong Thung lũng thiêng liêng, Peru",
+      "177": "Bên trên dãy Andes\ntrong Thung lũng thiêng liêng, Peru"
+    }
+  },
+  "AA3E5180-9092-428C-813E-BDCB1DA5A1BF": {
+    "name": "Bình minh dãy Andes",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Di chuyển qua những ngọn núi lúc bình minh\nở dãy Andes, Peru"
+    }
+  },
+  "6AA5FB67-C3EB-4791-AADF-E7BCEED35377": {
+    "name": "Dãy núi Andes",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Thả trôi về phía Humantay\nở dãy Andes, Peru",
+      "120": "Trên đường tới hồ Humantay\nở dãy Andes, Peru"
+    }
+  },
+  "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD": {
+    "name": "Cahuachi của Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Bay qua Cahuachi\ntrong Sa mạc Nazca, Peru",
+      "220": "Bên trên Sa mạc Nazca, Peru"
+    }
+  },
+  "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C": {
+    "name": "Vùng đất canh tác ở Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Bay qua vùng đất canh tác chắp vá\nở Cusco, Peru"
+    }
+  },
+  "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF": {
+    "name": "Khu bảo tồn núi Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Thả trôi trên Thung lũng sông Apurímac\nở Cusco, Peru",
+      "144": "Đi qua Waqrapukara\nở Cusco, Peru",
+      "221": "Bên trên Thung lũng sông Apurímac\nở Cusco, Peru"
+    }
+  },
+  "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F": {
+    "name": "Hình vẽ Phi hành gia Nazca",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Sa mạc Nazca, Peru",
+      "81": "Trên đường tới hình vẽ Phi hành gia\ntrong Sa mạc Nazca, Peru",
+      "129": "Đi qua hình vẽ Phi hành gia\ntrong Sa mạc Nazca, Peru"
+    }
+  },
+  "1752F319-A6EA-442C-A5E7-38BF5ABFD737": {
+    "name": "Đường Nazca của Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Bên trên Đường Nazca\ntrong Sa mạc Nazca, Peru"
+    }
+  },
+  "1ACA183D-B66E-4907-BDF7-04437B228643": {
+    "name": "Hình vẽ Con vẹt Nazca",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Trên đường tới hình vẽ Con vẹt\ntrong Sa mạc Nazca, Peru",
+      "28": "Đi qua hình vẽ Con vẹt\ntrong Sa mạc Nazca, Peru",
+      "200": "Bay qua Đường Nazca\ntrong Sa mạc Nazca, Peru"
+    }
+  },
+  "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B": {
+    "name": "Núi cầu vồng của Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Di chuyển qua Thung lũng đỏ\nở dãy Andes, Peru",
+      "318": "Trên đường tới Vinicunca\nở dãy Andes, Peru",
+      "374": "Đi qua Vinicunca\nở dãy Andes, Peru"
+    }
+  },
+  "0C979A11-1C9E-46B2-AE03-EBAE3509FE47": {
+    "name": "Thung lũng đỏ của Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Đi qua Vinicunca\nở dãy Andes, Peru",
+      "245": "Di chuyển qua Thung lũng đỏ\nở dãy Andes, Peru"
+    }
+  },
+  "101FB6B4-D021-4634-BAA3-FD975184C687": {
+    "name": "Thung lũng sông ở Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Bay qua sông Apurímac\nở Cusco, Peru"
+    }
+  },
+  "C22ECD94-01A1-4F46-A32E-5663C3761746": {
+    "name": "Thung lũng thiêng liêng của Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Đi qua kho lương thực Inca cổ đại\ntrong Thung lũng thiêng liêng, Peru",
+      "96": "Thả trôi trên sông Urubamba lúc hoàng hôn\ntrong Thung lũng thiêng liêng, Peru"
+    }
+  },
+  "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6": {
+    "name": "Ruộng muối của Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Bên trên Mỏ muối Maras\nở Cusco, Peru"
+    }
+  },
+  "518512CF-F850-4C41-8058-EDDFCF972821": {
+    "name": "Khu bảo tồn Tres Cañones của Peru",
+    "group": "Peru",
+    "pointsOfInterest": {
+      "0": "Di chuyển qua sông Apurímac\ntrong Khu bảo tồn Tres Cañones, Peru",
+      "186": "Trên đường tới di chỉ khảo cổ Taqrachullu\ntrong Khu bảo tồn Tres Cañones, Peru",
+      "241": "Đi qua di chỉ khảo cổ Taqrachullu\ntrong Khu bảo tồn Tres Cañones, Peru"
+    }
+  },
+  "F50639F6-A6E2-429F-A304-8192AB7B8199": {
+    "name": "Ted Lasso",
+    "group": "TV & Phim",
+    "pointsOfInterest": {
+      "0": "Trên đường tới Sân vận động Nelson Road\nTed Lasso trên Apple TV",
+      "220": "Bên trên Sân vận động Nelson Road\nTed Lasso trên Apple TV",
+      "307": "Phía bắc Sân vận động Nelson Road\nTed Lasso trên Apple TV"
+    }
+  },
+  "20BF1226-C110-4F7A-A493-CE2DCF2B8F18": {
+    "name": "Lực Lượng Nền Móng",
+    "group": "TV & Phim",
+    "pointsOfInterest": {
+      "0": "Làng mạc trên hành tinh Synnax\nLực Lượng Nền Móng trên Apple TV"
+    }
+  },
+  "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8": {
+    "name": "Hành Tinh Thời Tiền Sử: Kỷ Băng Hà",
+    "group": "TV & Phim",
+    "pointsOfInterest": {
+      "0": "Cuộc di cư của voi ma mút\nHành Tinh Thời Tiền Sử: Kỷ Băng Hà trên Apple TV"
+    }
+  },
+  "4DFE24ED-71CC-42D4-9FE8-3B8959B6CC19": {
+    "name": "Cổng Vàng Sáng (ngang)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Cổng Vàng Sáng (ngang)"
+    }
+  },
+  "11AB4259-C435-4F92-A108-D6B9CC6D2295": {
+    "name": "Cổng Vàng Sáng (dọc)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Cổng Vàng Sáng (dọc)"
+    }
+  },
+  "C6AECFD2-A365-4504-9E2C-F86343F9421F": {
+    "name": "Cổng Vàng Tối (ngang)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Cổng Vàng Tối (ngang)"
+    }
+  },
+  "731140AB-82EF-47B5-B62C-285BA7E112FD": {
+    "name": "Cổng Vàng Tối (dọc)",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Cổng Vàng Tối (dọc)"
+    }
+  },
+  "D8C8FC8B-9D11-4803-944F-DF284B35FE58": {
+    "name": "Máy Mac tím",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Máy Mac tím"
+    }
+  },
+  "94383DC9-59D3-43EC-9E8E-A783DA633E06": {
+    "name": "Máy Mac lam",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Máy Mac lam"
+    }
+  },
+  "C42AADA1-9110-472A-BF86-B1EF306DA846": {
+    "name": "Máy Mac hồng",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Máy Mac hồng"
+    }
+  },
+  "DD7690D7-1B94-4FAA-910C-993C182B6874": {
+    "name": "Máy Mac vàng",
+    "group": "Mac",
+    "pointsOfInterest": {
+      "0": "Máy Mac vàng"
+    }
   }
 }
